@@ -414,27 +414,36 @@ main{padding:0!important;margin:0!important}
 <!-- MODULE 6: AVATAR -->
 <section id="demo3" class="scroll-mt-24 card sm:p-8">
   <div id="h-demo3"></div>
-  <div class="mt-5 grid gap-3 sm:grid-cols-2" id="d3-concepts"></div>
-  <h3 class="mt-6 text-lg font-bold uppercase tracking-wider text-slate-500">How to run it in Vids</h3>
+  <div class="mt-5 rounded-2xl border border-indigo-100 bg-indigo-50/50 p-4">
+    <div class="flex flex-wrap items-center justify-between gap-2"><span class="text-base font-bold uppercase text-indigo-700">Step 1 — Write the script (paste into Claude, Gemini or ChatGPT)</span><button type="button" onclick="copyTextById('d3-meta')" class="rounded-lg bg-white px-2.5 py-1 text-base font-semibold text-indigo-700 ring-1 ring-indigo-200">Copy</button></div>
+    <p id="d3-meta" class="copybox mt-2">Write a 15-second explainer script about the Google Pixel's low-light camera. Use 30–35 words in 3 short sentences: hook, detail, ending. Keep it conversational, with no personal-experience claims like "I tested it." Then write 1 B-roll video prompt using: Subject, Action, Setting, Camera, Style, Mood. Use one smooth camera move.</p>
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-2"><span class="text-base font-bold uppercase text-emerald-800">Example result (33 words)</span><button type="button" onclick="copyTextById('d3-script')" class="rounded-lg bg-emerald-700 px-3 py-1 text-base font-semibold text-white">Copy</button></div>
+    <p id="d3-script" class="mt-2 rounded-xl bg-white p-3 text-lg text-slate-800 ring-1 ring-emerald-200">Looking for a phone that handles dim lighting? The Google Pixel's camera includes Night Sight, a mode designed to brighten dark scenes. If photos matter most to you, it's worth a closer look.</p>
+  </div>
+
+  <h3 class="mt-6 text-xl font-bold text-slate-900">Step 2 — Add the avatar in Vids</h3>
   <ol class="mt-2 list-decimal space-y-1 pl-5 text-base text-slate-700">
     <li>Click <strong>AI avatar</strong> in the sidebar.</li>
-    <li>Hover over avatars to hear each voice, then click <strong>Select</strong>.</li>
-    <li>Paste the script. Optionally type "[" to add tone tags.</li>
-    <li>Click <strong>Play preview</strong>, then <strong>Insert</strong>. Generation can take a few minutes — keep the window open.</li>
-    <li>Generate the B-roll from the AI video panel, <strong>Insert</strong> it, and drag it so it runs 0:05–0:10.</li>
+    <li>Hover to preview voices, then click <strong>Select</strong>.</li>
+    <li>Paste your script. You can type "[" to add tone tags if you want.</li>
+    <li>Click <strong>Play preview</strong>, then <strong>Insert</strong>. This takes a few minutes, so keep the window open.</li>
   </ol>
-  <div class="mt-5 rounded-2xl border border-indigo-100 bg-indigo-50/50 p-4">
-    <div class="flex justify-between gap-2"><span class="text-base font-bold uppercase text-indigo-700">Step 1 • Give to Claude / Gemini / ChatGPT</span><button type="button" onclick="copyTextById('d3-meta')" class="rounded-lg bg-white px-2.5 py-1 text-base font-semibold text-indigo-700 ring-1 ring-indigo-200">Copy</button></div>
-    <p id="d3-meta" class="copybox mt-2">Act as a tech YouTuber. Write a conversational 15-second explainer script (strictly 30–35 words, 3 short sentences: Hook, Detail, Ending) about the Google Pixel's low-light camera. Make no personal-experience claims (no "I tested it"). Then write 2 matching B-roll video prompts using the 6-part formula (Subject, Action, Setting, Camera, Style, Mood) with one smooth camera movement per clip.</p>
-  </div>
-  <div class="mt-4 grid gap-4 lg:grid-cols-2">
-    <div class="rounded-2xl border border-emerald-200 bg-emerald-50/40 p-4">
-      <div class="flex justify-between gap-2"><span class="text-base font-bold uppercase text-emerald-800">AI avatar script (33 words)</span><button type="button" onclick="copyTextById('d3-script')" class="rounded-lg bg-emerald-700 px-3 py-1 text-base font-semibold text-white">Copy</button></div>
-      <p id="d3-script" class="mt-2 text-lg text-slate-800">Looking for a phone that handles dim lighting? The Google Pixel's camera includes Night Sight, a mode designed to brighten dark scenes. If photos matter most to you, it's worth a closer look.</p>
-    </div>
-    <div id="d3-broll" class="rounded-2xl border border-slate-200 p-4"></div>
-  </div>
-  <p class="mt-3 rounded-lg bg-rose-50 p-2 text-base text-rose-900 ring-1 ring-rose-200"><strong>Disclosure:</strong> add a small "AI presenter" label in a corner or on the end card.</p>
+
+  <h3 class="mt-6 text-xl font-bold text-slate-900">Step 3 — Add the B-roll</h3>
+  <ol class="mt-2 list-decimal space-y-2 pl-5 text-base text-slate-700">
+    <li>Open the <strong>AI video</strong> panel and paste this prompt:
+      <div id="d3-broll" class="mt-2 rounded-2xl border-2 border-emerald-200 bg-white p-4"></div></li>
+    <li>Click <strong>Generate</strong>, then <strong>Insert</strong>.</li>
+    <li>Drag the clip onto a layer above the avatar, from 0:05 to 0:10. The avatar keeps talking underneath, and the cutaway hides any stiffness.</li>
+  </ol>
+
+  <h3 class="mt-6 text-xl font-bold text-slate-900">Before you publish</h3>
+  <ul class="mt-2 list-disc space-y-1 pl-5 text-base text-slate-700">
+    <li>Add a small "AI presenter" label in a corner or on the end card.</li>
+    <li>The avatar should never claim to have used the product.</li>
+  </ul>
+
+  <p class="mt-5 rounded-lg bg-amber-50 p-3 text-base text-amber-950 ring-1 ring-amber-200"><strong>Troubleshooting:</strong> If the avatar is silent, check your speakers. Then click the avatar's track and make sure its speaker icon isn't muted.</p>
 </section>
 
 <!-- MODULE 7: ETHICS -->
@@ -581,7 +590,7 @@ var SECTIONS=[
  {id:'meta',nav:'Meta-Prompting',badge:'The core skill',color:'indigo',title:'Meta-Prompting',sub:'Let a text AI write your beats, prompts and scripts. The most important skill in this class.',h:'h-meta'},
  {id:'demo1',nav:'Sound: Added After vs. In Sync',badge:'Video + audio',color:'blue',title:'Two Ways to Add Sound',sub:'Voiceover and music added after, versus sound generated in sync.',h:'h-demo1'},
  {id:'demo2',nav:'Animate a Photo (Product Hero)',badge:'Image-to-video',color:'amber',title:'Animate a Photo: Cheesecake Product Hero',sub:'Animate one clean still with one slow motion.',h:'h-demo2'},
- {id:'demo3',nav:'AI Avatar + B-Roll',badge:'Presenter + cutaways',color:'emerald',title:'AI Avatar + B-Roll Phone Explainer',sub:'A virtual presenter plus cutaway product footage.',h:'h-demo3'},
+ {id:'demo3',nav:'AI Avatar + B-Roll',badge:'Presenter + cutaways',color:'emerald',title:'AI Avatar + B-Roll Phone Explainer',sub:'A 15-second video: an AI presenter talks while product footage cuts in for the middle 5 seconds.',h:'h-demo3'},
  {id:'ethics',nav:'AI Ethics & Likeness',badge:'Responsible AI',color:'rose',title:'AI Ethics, Disclosure & Likeness',sub:'Guardrails so your videos stay trustworthy, legal and brand-safe.',h:'h-ethics'},
  {id:'recap',nav:'Golden Rules & Q&A',badge:'Wrap-up',color:'slate',title:'The 5 Golden Rules & Quick Q&A',sub:'',h:'h-recap'},
  {id:'lab',group:'Build Your Own',nav:'Build Your Video',badge:'Hands-on build',color:'violet',title:'Your Turn: Build a 15-Second Video',sub:'Pick your own subject and one of four tracks. Every step is below.',h:'h-lab'},
@@ -686,7 +695,6 @@ var D2_P1=[['camera','Camera','locked-off close-up with the camera still'],['sub
 var D2_C1='Locked-off close-up, camera still. A thin ribbon of warm golden caramel sauce slowly drizzles over the top of the cheesecake slice. Commercial food style; rich, appetizing, cozy café light.';
 var D2_P2=[['camera','Camera','very slow, smooth push-in toward the cheesecake slice'],['action','Action','soft window light gently shimmering across the glossy caramel layer'],['style','Style','commercial food style'],['mood','Mood','rich and appetizing']];
 var D2_C2='Very slow, smooth push-in toward the cheesecake slice, soft window light gently shimmering across the glossy caramel layer, commercial food style, rich and appetizing.';
-var D3_CONCEPTS=[['AI avatar','A built-in presenter with a synced voice — no camera needed. Keep scripts to 30–35 words for 15 seconds.','text-emerald-700'],['The avatar presents; it doesn\'t testify','It never claims to have used the product. A first-person review is fine only when the opinion is your own and the video says an AI presenter is reading it.','text-rose-700'],['B-roll layering','Place a 4–5 second product cutaway over seconds 5–10 while the avatar keeps talking. It hides any avatar stiffness.','text-indigo-700'],['If the avatar is silent','Check your speakers, then select the avatar\'s track in the timeline and make sure its speaker icon isn\'t muted.','text-amber-700']];
 var D3_P=[['subject','Subject','a sleek matte-black smartphone'],['action','Action','resting'],['setting','Setting','on a dark wooden café table, soft evening window light reflecting off the glass back'],['camera','Camera','slow smooth pan from left to right'],['style','Style','crisp commercial tech style'],['mood','Mood','modern']];
 var D3_C='A sleek matte-black smartphone resting on a dark wooden café table, soft evening window light reflecting off the glass back, slow smooth pan from left to right, crisp commercial tech style, modern.';
 var SCEN=[['Animating a photo of your own bakery\'s cheesecake for an organic Instagram Reel.','green','GREEN LIGHT','You own the image and nobody is misled.'],['A built-in Vids AI avatar narrating an internal explainer or social promo.','yellow','YELLOW LIGHT','Fine when clearly labeled "AI presenter" and never posing as a real customer, reviewer or employee.'],['Animating a coworker\'s headshot or a celebrity\'s face to endorse your product.','red','RED LIGHT','Uses someone\'s likeness without permission and creates a misleading endorsement.'],['A realistic fake "customer testimonial" video in a paid ad.','red','RED LIGHT','Deceptive advertising. AI should demonstrate ideas, never invent real human reviews.']];
@@ -845,8 +853,7 @@ function renderDemo1(){
 function renderDemos(){
   $('d2-concepts').innerHTML=conceptCards(D2_CONCEPTS);
   $('d2-prompts').innerHTML=promptBlock('Primary Animate prompt • one slow food motion',D2_P1,D2_C1,{where:'Upload your photo → <b>Animate image</b> → paste → <b>Generate</b>.'})+promptBlock('Backup • camera-only push-in',D2_P2,D2_C2,{bg:'bg-slate-50/60',where:'Same photo, same Animate panel. Use this if the first one warps.'});
-  $('d3-concepts').innerHTML=conceptCards(D3_CONCEPTS);
-  $('d3-broll').innerHTML=promptBlock('B-roll cutaway (seconds 5–10)',D3_P,D3_C,{where:'Create → paste → <b>Generate</b> → Insert on a layer above the avatar, over seconds 5–10.'}).replace('rounded-2xl border border-slate-200 p-4 bg-white','');
+  $('d3-broll').innerHTML='<div class="flex flex-wrap items-center justify-between gap-2"><span class="text-base font-bold uppercase tracking-wider text-slate-600">B-roll prompt</span><button type="button" onclick="copyTextById(\'d3-broll-clean\')" class="rounded-lg bg-slate-900 px-3 py-1 text-base font-semibold text-white hover:bg-indigo-600">Copy</button></div><p class="mt-2 text-lg leading-loose text-slate-800">'+tokens(D3_P)+'</p><span id="d3-broll-clean" class="hidden">'+esc(D3_C)+'</span>';
 }
 function renderEthics(){
   var col={green:['emerald','bg-emerald-600'],yellow:['amber','bg-amber-500'],red:['rose','bg-rose-600']};
