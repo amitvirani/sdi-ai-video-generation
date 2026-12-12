@@ -13,6 +13,7 @@
 body{font-family:'Inter',system-ui,-apple-system,sans-serif}
 .instructor-only{display:none}
 body.instructor-mode .instructor-only{display:block}
+@media(min-width:1024px){body.sidebar-collapsed #sidebar{display:none!important}}
 .instr-dot{display:none}
 body.instructor-mode .instr-dot{display:inline-block}
 .p6-token{transition:opacity .2s ease,box-shadow .2s ease;border-radius:6px;padding:1px 6px;font-weight:500}
@@ -66,7 +67,7 @@ main{padding:0!important;margin:0!important}
 <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md">
   <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
     <div class="flex items-center gap-3">
-      <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" onclick="openMobileMenu()" class="rounded-xl p-2 text-slate-600 hover:bg-slate-100 lg:hidden">☰</button>
+      <button id="mobile-menu-btn" type="button" aria-label="Show or hide the lesson sidebar" title="Show / hide sidebar" aria-expanded="true" aria-controls="sidebar" onclick="toggleSidebar()" class="rounded-xl p-2 text-xl text-slate-600 hover:bg-slate-100">☰</button>
       <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white">🎬</div>
       <div>
         <h1 class="text-sm font-bold leading-tight tracking-tight text-slate-900 sm:text-xl">AI Video Generation Class</h1>
@@ -954,6 +955,15 @@ function copyTextById(id){
   }
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){showToast('Copied to clipboard!');},fallback);}else fallback();
 }
+function toggleSidebar(){
+  if(window.innerWidth<1024){openMobileMenu();return;}
+  setSidebarCollapsed(!document.body.classList.contains('sidebar-collapsed'));
+}
+function setSidebarCollapsed(c){
+  document.body.classList.toggle('sidebar-collapsed',c);
+  $('mobile-menu-btn').setAttribute('aria-expanded',!c);
+  try{localStorage.setItem('sidebarCollapsed',c?'1':'0');}catch(e){}
+}
 function openMobileMenu(){$('sidebar').classList.remove('-translate-x-full');$('mobile-backdrop').classList.remove('hidden');}
 function closeMobileMenu(){$('sidebar').classList.add('-translate-x-full');$('mobile-backdrop').classList.add('hidden');}
 function setupScrollSpy(){
@@ -971,6 +981,7 @@ function setupScrollSpy(){
 renderNav();renderLegend();renderHeads();renderOverview();renderBeats();renderFormula();renderMeta();renderDemo1();renderDemos();renderEthics();renderRecap();renderLab();renderCheat();renderGlossary();
 buildMetaPrompt();switchComparison('strong');updateProgress();setupScrollSpy();
 (function(){var m=(location.search.match(/[?&]mode=(instructor|audience)/)||[])[1];if(!m){try{m=localStorage.getItem('viewMode');}catch(e){}}setMode(m==='instructor'?'instructor':'audience',true);})();
+(function(){var c;try{c=localStorage.getItem('sidebarCollapsed')==='1';}catch(e){}if(c)setSidebarCollapsed(true);})();
 </script>
 </body>
 </html>
