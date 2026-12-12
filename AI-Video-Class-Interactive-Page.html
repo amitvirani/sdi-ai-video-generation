@@ -13,6 +13,8 @@
 body{font-family:'Inter',system-ui,-apple-system,sans-serif}
 .instructor-only{display:none}
 body.instructor-mode .instructor-only{display:block}
+.instr-dot{display:none}
+body.instructor-mode .instr-dot{display:inline-block}
 .p6-token{transition:opacity .2s ease,box-shadow .2s ease;border-radius:6px;padding:1px 6px;font-weight:500}
 body[data-highlight-part] .p6-token{opacity:.25}
 body[data-highlight-part="subject"] .p6-token[data-part="subject"],
@@ -74,8 +76,8 @@ main{padding:0!important;margin:0!important}
     <div class="flex items-center gap-2 sm:gap-3">
       <a href="#cheat-sheet" class="hidden rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 sm:inline-flex">📋 1-Page Cheat Sheet</a>
       <div class="flex items-center rounded-xl border border-slate-200 bg-slate-100 p-1" role="group" aria-label="View Mode">
-        <button type="button" id="btn-audience-mode" onclick="setMode('audience')" class="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 shadow-sm">Audience</button>
-        <button type="button" id="btn-instructor-mode" onclick="setMode('instructor')" class="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900">Instructor</button>
+        <button type="button" id="btn-audience-mode" aria-pressed="true" onclick="setMode('audience')" class="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 shadow-sm">Audience</button>
+        <button type="button" id="btn-instructor-mode" aria-pressed="false" onclick="setMode('instructor')" class="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900">Instructor</button>
       </div>
     </div>
   </div>
@@ -756,7 +758,7 @@ function renderNav(){
   var h='';
   SECTIONS.forEach(function(s){
     if(s.group)h+='<p class="px-2 '+(h?'pt-3 ':'')+'pb-1 text-[11px] font-bold uppercase tracking-wider text-slate-400">'+esc(s.group)+'</p>';
-    h+='<a href="#'+s.id+'" onclick="closeMobileMenu()" class="nav-link flex items-center rounded-xl px-3 py-2 font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-700">'+esc(s.nav)+'</a>';
+    h+='<a href="#'+s.id+'" onclick="closeMobileMenu()" class="nav-link flex items-center rounded-xl px-3 py-2 font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-700">'+esc(s.nav)+(document.querySelector('#'+s.id+' .instructor-only')?'<span class="instr-dot ml-auto h-2 w-2 shrink-0 rounded-full bg-amber-500" title="Has instructor notes"></span>':'')+'</a>';
   });
   $('nav-list').innerHTML=h;
 }
@@ -871,9 +873,16 @@ function renderGlossary(){
 </script>
 <script>
 /* ================= INTERACTIONS ================= */
-function setMode(mode){
+function setMode(mode,silent){
   var inst=mode==='instructor';
   document.body.classList.toggle('instructor-mode',inst);
+  $('btn-instructor-mode').setAttribute('aria-pressed',inst);
+  $('btn-audience-mode').setAttribute('aria-pressed',!inst);
+  try{localStorage.setItem('viewMode',inst?'instructor':'audience');}catch(e){}
+  if(!silent){
+    var n=document.querySelectorAll('.instructor-only').length;
+    showToast(inst?'Instructor mode on: '+n+' notes shown (amber dots in the sidebar)':'Audience mode on: instructor notes hidden');
+  }
   $('btn-instructor-mode').className='rounded-lg px-3 py-1.5 text-xs font-semibold '+(inst?'bg-white text-slate-900 shadow-sm':'text-slate-600 hover:text-slate-900');
   $('btn-audience-mode').className='rounded-lg px-3 py-1.5 text-xs font-semibold '+(inst?'text-slate-600 hover:text-slate-900':'bg-white text-slate-900 shadow-sm');
 }
@@ -961,6 +970,7 @@ function setupScrollSpy(){
 /* ================= INIT ================= */
 renderNav();renderLegend();renderHeads();renderOverview();renderBeats();renderFormula();renderMeta();renderDemo1();renderDemos();renderEthics();renderRecap();renderLab();renderCheat();renderGlossary();
 buildMetaPrompt();switchComparison('strong');updateProgress();setupScrollSpy();
+(function(){var m=(location.search.match(/[?&]mode=(instructor|audience)/)||[])[1];if(!m){try{m=localStorage.getItem('viewMode');}catch(e){}}setMode(m==='instructor'?'instructor':'audience',true);})();
 </script>
 </body>
 </html>
