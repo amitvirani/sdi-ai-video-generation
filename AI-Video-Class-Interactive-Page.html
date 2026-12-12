@@ -32,16 +32,16 @@ body[data-highlight-part="sound"] .p6-token[data-part="sound"]{opacity:1;box-sha
 .p6-token[data-part="mood"]{background:#cffafe;color:#164e63}
 .p6-token[data-part="sound"]{background:#ffedd5;color:#7c2d12}
 .nav-link.active{background:#eef2ff;color:#4338ca;font-weight:600}
-.tab-btn{border:1px solid #e2e8f0;background:#f8fafc;color:#475569;border-radius:12px;padding:6px 12px;font-size:12px;font-weight:600;transition:all .15s}
+.tab-btn{border:1px solid #e2e8f0;background:#f8fafc;color:#475569;border-radius:12px;padding:6px 12px;font-size:16px;font-weight:600;transition:all .15s}
 .tab-btn:hover{background:#eef2ff;color:#4338ca}
 .tab-btn.on{background:#4f46e5;color:#fff;border-color:#4f46e5}
 .card{border:1px solid #e2e8f0;border-radius:24px;background:#fff;padding:1.5rem;box-shadow:0 1px 2px rgba(0,0,0,.04)}
-.pill{display:inline-block;border-radius:999px;padding:2px 12px;font-size:12px;font-weight:700}
-.tbl{width:100%;border-collapse:collapse;font-size:12px}
+.pill{display:inline-block;border-radius:999px;padding:2px 12px;font-size:16px;font-weight:700}
+.tbl{width:100%;border-collapse:collapse;font-size:16px}
 .tbl th{background:#f1f5f9;text-align:left;padding:8px 10px;font-weight:700;color:#334155;border-bottom:1px solid #e2e8f0}
 .tbl td{padding:8px 10px;border-bottom:1px solid #f1f5f9;vertical-align:top;color:#475569}
 .tbl td:first-child{font-weight:600;color:#0f172a}
-.copybox{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;line-height:1.6;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;color:#334155;white-space:pre-wrap}
+.copybox{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:16px;line-height:1.6;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;color:#334155;white-space:pre-wrap}
 @media print{
 @page{size:letter portrait;margin:.35in}
 *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
@@ -59,7 +59,7 @@ main{padding:0!important;margin:0!important}
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
 
-<div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-5 right-5 z-50 flex translate-y-4 items-center gap-2.5 rounded-xl bg-slate-900 px-4 py-3 text-sm font-medium text-white opacity-0 shadow-xl transition-all duration-300">
+<div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-5 right-5 z-50 flex translate-y-4 items-center gap-2.5 rounded-xl bg-slate-900 px-4 py-3 text-lg font-medium text-white opacity-0 shadow-xl transition-all duration-300">
   <span class="text-emerald-400">✓</span><span id="toast-message">Copied!</span>
 </div>
 
@@ -67,17 +67,17 @@ main{padding:0!important;margin:0!important}
   <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
     <div class="flex items-center gap-3">
       <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" onclick="openMobileMenu()" class="rounded-xl p-2 text-slate-600 hover:bg-slate-100 lg:hidden">☰</button>
-      <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white">🎬</div>
+      <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white">🎬</div>
       <div>
-        <h1 class="text-sm font-bold tracking-tight text-slate-900 sm:text-base">AI Video Generation Class</h1>
-        <p class="hidden text-xs text-slate-500 sm:block">Hands-On Workshop • Google Vids + Meta-Prompting</p>
+        <h1 class="text-sm font-bold leading-tight tracking-tight text-slate-900 sm:text-xl">AI Video Generation Class</h1>
+        <p class="hidden text-base text-slate-500 sm:block">Hands-On Workshop • Google Vids + Meta-Prompting</p>
       </div>
     </div>
     <div class="flex items-center gap-2 sm:gap-3">
-      <a href="#cheat-sheet" class="hidden rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 sm:inline-flex">📋 1-Page Cheat Sheet</a>
-      <div class="flex items-center rounded-xl border border-slate-200 bg-slate-100 p-1" role="group" aria-label="View Mode">
-        <button type="button" id="btn-audience-mode" aria-pressed="true" onclick="setMode('audience')" class="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 shadow-sm">Audience</button>
-        <button type="button" id="btn-instructor-mode" aria-pressed="false" onclick="setMode('instructor')" class="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900">Instructor</button>
+      <a href="#cheat-sheet" class="hidden rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-1.5 text-base font-semibold text-indigo-700 hover:bg-indigo-100 sm:inline-flex">📋 1-Page Cheat Sheet</a>
+      <div class="flex shrink-0 items-center rounded-xl border border-slate-200 bg-slate-100 p-1" role="group" aria-label="View Mode">
+        <button type="button" id="btn-audience-mode" aria-pressed="true" onclick="setMode('audience')" class="rounded-lg bg-white px-2.5 py-1.5 text-sm font-semibold sm:px-3 sm:text-base text-slate-900 shadow-sm">Audience</button>
+        <button type="button" id="btn-instructor-mode" aria-pressed="false" onclick="setMode('instructor')" class="rounded-lg px-2.5 py-1.5 text-sm font-semibold sm:px-3 sm:text-base text-slate-600 hover:text-slate-900">Instructor</button>
       </div>
     </div>
   </div>
@@ -87,21 +87,21 @@ main{padding:0!important;margin:0!important}
 
 <div class="page-grid mx-auto flex max-w-7xl gap-8 px-4 py-6 sm:px-6 lg:px-8">
 
-<aside id="sidebar" class="fixed inset-y-0 left-0 z-50 w-72 -translate-x-full overflow-y-auto border-r border-slate-200 bg-white p-5 transition-transform duration-200 lg:sticky lg:top-20 lg:z-10 lg:block lg:h-[calc(100vh-6rem)] lg:w-64 lg:shrink-0 lg:translate-x-0 lg:rounded-2xl lg:border">
+<aside id="sidebar" class="fixed inset-y-0 left-0 z-50 w-72 -translate-x-full overflow-y-auto border-r border-slate-200 bg-white p-5 transition-transform duration-200 lg:sticky lg:top-20 lg:z-10 lg:block lg:h-[calc(100vh-6rem)] lg:w-72 lg:shrink-0 lg:translate-x-0 lg:rounded-2xl lg:border">
   <div class="mb-4 flex items-center justify-between lg:hidden">
-    <span class="text-sm font-bold text-slate-900">Lesson Navigation</span>
+    <span class="text-lg font-bold text-slate-900">Lesson Navigation</span>
     <button type="button" onclick="closeMobileMenu()" class="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100">✕</button>
   </div>
   <div class="mb-5 rounded-xl border border-slate-100 bg-slate-50 p-3">
-    <div class="mb-1.5 flex justify-between text-xs font-semibold text-slate-600"><span>Workshop Progress</span><span id="progress-text">0 / 0</span></div>
+    <div class="mb-1.5 flex justify-between text-base font-semibold text-slate-600"><span>Workshop Progress</span><span id="progress-text">0 / 0</span></div>
     <div class="h-2 w-full overflow-hidden rounded-full bg-slate-200"><div id="progress-bar" class="h-full w-0 rounded-full bg-indigo-600 transition-all duration-300"></div></div>
-    <p class="mt-1.5 text-[11px] text-slate-500">Check off sections as we go!</p>
+    <p class="mt-1.5 text-sm text-slate-500">Check off sections as we go!</p>
   </div>
-  <nav class="space-y-1 text-sm" aria-label="Lesson Sections" id="nav-list"></nav>
+  <nav class="space-y-1 text-lg" aria-label="Lesson Sections" id="nav-list"></nav>
   <div class="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-3">
     <div class="mb-2 flex items-center justify-between">
-      <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Highlight 6 Parts</span>
-      <button type="button" onclick="setHighlightPart(null)" class="text-[11px] font-semibold text-indigo-600 hover:underline">Reset</button>
+      <span class="text-sm font-bold uppercase tracking-wider text-slate-500">Highlight 6 Parts</span>
+      <button type="button" onclick="setHighlightPart(null)" class="text-sm font-semibold text-indigo-600 hover:underline">Reset</button>
     </div>
     <div class="flex flex-wrap gap-1.5" id="legend"></div>
   </div>
@@ -112,23 +112,23 @@ main{padding:0!important;margin:0!important}
 <!-- OVERVIEW -->
 <section id="overview" class="scroll-mt-24 space-y-6">
   <div class="overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 p-6 text-white shadow-lg sm:p-8">
-    <div class="flex flex-wrap gap-2 text-xs font-semibold">
+    <div class="flex flex-wrap gap-2 text-base font-semibold">
       <span class="rounded-full bg-white/20 px-3 py-1">Google Vids</span>
       <span class="rounded-full bg-white/20 px-3 py-1">Gemini / Claude / ChatGPT</span>
       <span class="rounded-full bg-emerald-400/20 px-3 py-1 text-emerald-100">Beginner-Friendly • Hands-On</span>
     </div>
-    <h2 class="mt-4 text-2xl font-extrabold tracking-tight sm:text-4xl">From Idea to 15-Second AI Video</h2>
-    <p class="mt-3 max-w-2xl text-sm leading-relaxed text-indigo-100 sm:text-base">Learn the 3-beat formula, the 6-part prompt and meta-prompting, watch live demos with sound added two different ways, then build and export your own 15-second video.</p>
+    <h2 class="mt-4 text-4xl font-extrabold tracking-tight sm:text-6xl">From Idea to 15-Second AI Video</h2>
+    <p class="mt-3 max-w-2xl text-lg leading-relaxed text-indigo-100 sm:text-xl">Learn the 3-beat formula, the 6-part prompt and meta-prompting, watch live demos with sound added two different ways, then build and export your own 15-second video.</p>
     <div class="mt-6 grid gap-3 sm:grid-cols-3">
-      <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15"><div class="text-xs font-bold uppercase text-amber-200">Pre-class</div><div class="mt-1 font-bold">AI Image Generation</div><p class="mt-1 text-xs text-indigo-100">Make a clean, text-free still to animate later.</p></div>
-      <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15"><div class="text-xs font-bold uppercase text-indigo-200">Learn</div><div class="mt-1 font-bold">Techniques, Demos &amp; Ethics</div><p class="mt-1 text-xs text-indigo-100">Beats, 6-part prompts, meta-prompting, 3 demos, responsible AI.</p></div>
-      <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15"><div class="text-xs font-bold uppercase text-emerald-200">Build</div><div class="mt-1 font-bold">Hands-On Lab</div><p class="mt-1 text-xs text-indigo-100">Pick a track, follow the click-by-click guide, export an MP4.</p></div>
+      <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15"><div class="text-base font-bold uppercase text-amber-200">Pre-class</div><div class="mt-1 font-bold">AI Image Generation</div><p class="mt-1 text-base text-indigo-100">Make a clean, text-free still to animate later.</p></div>
+      <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15"><div class="text-base font-bold uppercase text-indigo-200">Learn</div><div class="mt-1 font-bold">Techniques, Demos &amp; Ethics</div><p class="mt-1 text-base text-indigo-100">Beats, 6-part prompts, meta-prompting, 3 demos, responsible AI.</p></div>
+      <div class="rounded-2xl bg-white/10 p-4 ring-1 ring-white/15"><div class="text-base font-bold uppercase text-emerald-200">Build</div><div class="mt-1 font-bold">Hands-On Lab</div><p class="mt-1 text-base text-indigo-100">Pick a track, follow the click-by-click guide, export an MP4.</p></div>
     </div>
   </div>
 
   <div class="card">
-    <h3 class="text-base font-bold text-slate-900">Before class: accounts &amp; limits</h3>
-    <p class="mt-1 text-xs text-slate-600">Google AI Pro unlocks everything. A free personal Google account still makes a finished video, but without AI music.</p>
+    <h3 class="text-xl font-bold text-slate-900">Before class: accounts &amp; limits</h3>
+    <p class="mt-1 text-base text-slate-600">Google AI Pro unlocks everything. A free personal Google account still makes a finished video, but without AI music.</p>
     <div class="mt-3 overflow-x-auto"><table class="tbl">
       <tr><th>Monthly allowance</th><th>Free personal account</th><th>Google AI Pro</th></tr>
       <tr><td>AI video clips</td><td>60 seconds</td><td>500 seconds</td></tr>
@@ -137,75 +137,75 @@ main{padding:0!important;margin:0!important}
       <tr><td>Image generation</td><td>1 credit each</td><td>30</td></tr>
       <tr><td>AI music</td><td>Not available — use Vids stock music</td><td>50 × 30-second clips, 20 full songs</td></tr>
     </table></div>
-    <p class="mt-2 text-[11px] text-slate-500">Source: <a class="underline" href="https://support.google.com/docs/answer/15609411?hl=en" target="_blank" rel="noopener">Google's Vids availability page</a>. Avatar languages and availability vary by plan and country — confirm the AI avatar option appears in your account.</p>
+    <p class="mt-2 text-sm text-slate-500">Source: <a class="underline" href="https://support.google.com/docs/answer/15609411?hl=en" target="_blank" rel="noopener">Google's Vids availability page</a>. Avatar languages and availability vary by plan and country — confirm the AI avatar option appears in your account.</p>
     <div class="mt-4 grid gap-3 md:grid-cols-2">
-      <div class="rounded-xl bg-slate-50 p-3 text-xs text-slate-700"><strong>Bring:</strong> laptop, charger, headphones. Sign in to Google and open <strong>vids.new</strong> to confirm access. Optional: 1–2 uncluttered product photos you own (no logos or printed text).</div>
-      <div class="rounded-xl border border-sky-200 bg-sky-50 p-3 text-xs text-sky-950"><strong>Plan B (free account):</strong> follow the full workflow on your 60 seconds — one Shot 1 plus Extend, an AI voiceover paid with credits, and Vids stock music. No Google account? Pair with a neighbor.</div>
+      <div class="rounded-xl bg-slate-50 p-3 text-base text-slate-700"><strong>Bring:</strong> laptop, charger, headphones. Sign in to Google and open <strong>vids.new</strong> to confirm access. Optional: 1–2 uncluttered product photos you own (no logos or printed text).</div>
+      <div class="rounded-xl border border-sky-200 bg-sky-50 p-3 text-base text-sky-950"><strong>Plan B (free account):</strong> follow the full workflow on your 60 seconds — one Shot 1 plus Extend, an AI voiceover paid with credits, and Vids stock music. No Google account? Pair with a neighbor.</div>
     </div>
   </div>
 
   <div class="instructor-only rounded-2xl border-2 border-amber-300 bg-amber-50/90 p-5">
-    <div class="flex items-center gap-2"><span class="rounded-lg bg-amber-500 px-2.5 py-1 text-xs font-bold uppercase text-white">Instructor Prep</span><h3 class="text-base font-bold text-amber-950">Checklist (hidden in Audience mode)</h3></div>
-    <ul id="prep-list" class="mt-3 grid gap-2 text-xs text-slate-700 md:grid-cols-2"></ul>
+    <div class="flex items-center gap-2"><span class="rounded-lg bg-amber-500 px-2.5 py-1 text-base font-bold uppercase text-white">Instructor Prep</span><h3 class="text-xl font-bold text-amber-950">Checklist (hidden in Audience mode)</h3></div>
+    <ul id="prep-list" class="mt-3 grid gap-2 text-base text-slate-700 md:grid-cols-2"></ul>
   </div>
 </section>
 
 <!-- PRE-CLASS -->
 <section id="pre-class" class="scroll-mt-24 card sm:p-8">
   <div id="h-pre"></div>
-  <div class="mt-5 rounded-2xl border border-indigo-100 bg-indigo-50/50 p-4 text-sm text-slate-700">
+  <div class="mt-5 rounded-2xl border border-indigo-100 bg-indigo-50/50 p-4 text-lg text-slate-700">
     <strong>Why a still first?</strong> Text-to-video is unpredictable for a specific product or character. A crisp still, animated in Vids, gives consistent, ad-ready clips. Make stills in <strong>Vids image generation</strong> or the <strong>Gemini app</strong> (ChatGPT also works). Claude can write the image prompt but doesn't create images.
   </div>
-  <h3 class="mt-5 text-sm font-bold uppercase tracking-wider text-slate-500">4 Rules for an Animate-Ready Still</h3>
+  <h3 class="mt-5 text-lg font-bold uppercase tracking-wider text-slate-500">4 Rules for an Animate-Ready Still</h3>
   <div class="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-xs font-extrabold text-indigo-700">1. One centered subject</div><p class="mt-1 text-xs text-slate-600">Cluttered frames with many items warp during motion.</p></div>
-    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-xs font-extrabold text-emerald-700">2. Simple background</div><p class="mt-1 text-xs text-slate-600">Soft blur (shallow depth of field): subject sharp, background blurred.</p></div>
-    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-xs font-extrabold text-rose-700">3. No text or logos</div><p class="mt-1 text-xs text-slate-600">Includes branded items with printed names. AI video scrambles lettering.</p></div>
-    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-xs font-extrabold text-amber-700">4. Match the shape</div><p class="mt-1 text-xs text-slate-600">16:9 or 9:16 from the start. Vids adds black bars to mismatched images.</p></div>
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-base font-extrabold text-indigo-700">1. One centered subject</div><p class="mt-1 text-base text-slate-600">Cluttered frames with many items warp during motion.</p></div>
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-base font-extrabold text-emerald-700">2. Simple background</div><p class="mt-1 text-base text-slate-600">Soft blur (shallow depth of field): subject sharp, background blurred.</p></div>
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-base font-extrabold text-rose-700">3. No text or logos</div><p class="mt-1 text-base text-slate-600">Includes branded items with printed names. AI video scrambles lettering.</p></div>
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-base font-extrabold text-amber-700">4. Match the shape</div><p class="mt-1 text-base text-slate-600">16:9 or 9:16 from the start. Vids adds black bars to mismatched images.</p></div>
   </div>
 
   <div class="mt-6 rounded-2xl border border-indigo-200 bg-gradient-to-br from-slate-50 to-indigo-50/40 p-5">
-    <h3 class="text-base font-bold text-slate-900">✨ Clean Still Image Prompt Builder</h3>
+    <h3 class="text-xl font-bold text-slate-900">✨ Clean Still Image Prompt Builder</h3>
     <div class="mt-4 grid gap-4 lg:grid-cols-2">
       <div class="space-y-3 rounded-xl border border-slate-200 bg-white p-4">
         <div class="grid gap-3 sm:grid-cols-2">
-          <div><label for="img-cat" class="block text-[11px] font-bold uppercase text-slate-600">1. Subject type</label>
-            <select id="img-cat" onchange="buildImagePrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs"><option value="food">Dessert / Food</option><option value="product">Product / Gadget</option><option value="scenic">Scene / Place</option></select></div>
-          <div><label for="img-ratio" class="block text-[11px] font-bold uppercase text-slate-600">2. Aspect ratio</label>
-            <select id="img-ratio" onchange="buildImagePrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs"><option value="9:16 vertical">9:16 Vertical (Reels/Shorts)</option><option value="16:9 widescreen">16:9 Widescreen (YouTube)</option></select></div>
+          <div><label for="img-cat" class="block text-sm font-bold uppercase text-slate-600">1. Subject type</label>
+            <select id="img-cat" onchange="buildImagePrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base"><option value="food">Dessert / Food</option><option value="product">Product / Gadget</option><option value="scenic">Scene / Place</option></select></div>
+          <div><label for="img-ratio" class="block text-sm font-bold uppercase text-slate-600">2. Aspect ratio</label>
+            <select id="img-ratio" onchange="buildImagePrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base"><option value="9:16 vertical">9:16 Vertical (Reels/Shorts)</option><option value="16:9 widescreen">16:9 Widescreen (YouTube)</option></select></div>
         </div>
-        <div><label for="img-subject" class="block text-[11px] font-bold uppercase text-slate-600">3. Your subject</label>
-          <input id="img-subject" type="text" oninput="buildImagePrompt()" placeholder="e.g., iced pistachio latte, ceramic mug, matte-black earbuds" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs" /></div>
-        <div><label for="img-lighting" class="block text-[11px] font-bold uppercase text-slate-600">4. Lighting &amp; setting</label>
-          <select id="img-lighting" onchange="buildImagePrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs">
+        <div><label for="img-subject" class="block text-sm font-bold uppercase text-slate-600">3. Your subject</label>
+          <input id="img-subject" type="text" oninput="buildImagePrompt()" placeholder="e.g., iced pistachio latte, ceramic mug, matte-black earbuds" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base" /></div>
+        <div><label for="img-lighting" class="block text-sm font-bold uppercase text-slate-600">4. Lighting &amp; setting</label>
+          <select id="img-lighting" onchange="buildImagePrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base">
             <option value="on a warm rustic wooden café table with soft golden window light">Warm rustic café, window light</option>
             <option value="on a clean minimalist studio backdrop with soft diffused lighting">Clean minimalist studio</option>
             <option value="in moody evening lighting with soft ambient reflections">Moody evening light</option>
             <option value="on a bright sunlit outdoor tabletop with soft natural shadows">Bright sunlit outdoor table</option></select></div>
       </div>
       <div class="flex flex-col justify-between rounded-xl bg-slate-900 p-4 text-slate-100">
-        <div><span class="text-[11px] font-bold uppercase text-indigo-300">Ready-to-paste image prompt</span>
-          <p id="img-output" class="mt-2 font-mono text-xs leading-relaxed text-slate-200"></p></div>
+        <div><span class="text-sm font-bold uppercase text-indigo-300">Ready-to-paste image prompt</span>
+          <p id="img-output" class="mt-2 font-mono text-base leading-relaxed text-slate-200"></p></div>
         <div class="mt-4 flex gap-2">
-          <button type="button" onclick="copyTextById('img-output')" class="flex-1 rounded-xl bg-indigo-500 px-3 py-2 text-xs font-bold text-white hover:bg-indigo-400">Copy Image Prompt</button>
-          <button type="button" onclick="fillSampleImageIdea()" class="rounded-xl bg-white/10 px-3 py-2 text-xs font-semibold hover:bg-white/20">Try Example</button>
+          <button type="button" onclick="copyTextById('img-output')" class="flex-1 rounded-xl bg-indigo-500 px-3 py-2 text-base font-bold text-white hover:bg-indigo-400">Copy Image Prompt</button>
+          <button type="button" onclick="fillSampleImageIdea()" class="rounded-xl bg-white/10 px-3 py-2 text-base font-semibold hover:bg-white/20">Try Example</button>
         </div>
       </div>
     </div>
   </div>
 
-  <h3 class="mt-6 text-sm font-bold uppercase tracking-wider text-slate-500">Starter prompts (one-click copy)</h3>
+  <h3 class="mt-6 text-lg font-bold uppercase tracking-wider text-slate-500">Starter prompts (one-click copy)</h3>
   <div class="mt-3 grid gap-3 md:grid-cols-2" id="starter-grid"></div>
-  <p class="mt-3 rounded-xl bg-rose-50 p-3 text-xs text-rose-900 ring-1 ring-rose-200">Every person in class demos is AI-generated. Never animate a photo of real children or other real people without their permission.</p>
+  <p class="mt-3 rounded-xl bg-rose-50 p-3 text-base text-rose-900 ring-1 ring-rose-200">Every person in class demos is AI-generated. Never animate a photo of real children or other real people without their permission.</p>
 </section>
 
 <!-- MODULE 1 -->
 <section id="concepts" class="scroll-mt-24 card sm:p-8">
   <div id="h-concepts"></div>
-  <p class="mt-5 text-sm leading-relaxed text-slate-700">Every 15-second video is three 5-second beats. Think of a <strong>movie trailer</strong>: grab attention, show the best part, then say what to do next. Click a beat to see what it does.</p>
+  <p class="mt-5 text-lg leading-relaxed text-slate-700">Every 15-second video is three 5-second beats. Think of a <strong>movie trailer</strong>: grab attention, show the best part, then say what to do next. Click a beat to see what it does.</p>
   <div class="mt-4 flex flex-wrap gap-2" id="beat-tabs"></div>
   <div id="beat-panel" class="mt-3 rounded-2xl border border-slate-200 bg-slate-50 p-5"></div>
-  <ul class="mt-3 grid gap-2 text-xs text-slate-700 md:grid-cols-3">
+  <ul class="mt-3 grid gap-2 text-base text-slate-700 md:grid-cols-3">
     <li class="rounded-xl bg-indigo-50 p-3"><strong>Hook:</strong> never open on a logo, title card or slow fade. Something should move in the first second.</li>
     <li class="rounded-xl bg-violet-50 p-3"><strong>Detail:</strong> one point only. If the product has three features, show the strongest.</li>
     <li class="rounded-xl bg-emerald-50 p-3"><strong>Call to action:</strong> one short, specific action. Add it as Vids text — AI video can't spell.</li>
@@ -213,25 +213,25 @@ main{padding:0!important;margin:0!important}
 
   <div class="mt-6 grid gap-5 md:grid-cols-2">
     <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
-      <h3 class="text-base font-bold text-slate-900">Aspect ratio &amp; safe zones</h3>
-      <p class="mt-1.5 text-xs leading-relaxed text-slate-600">Choose the shape <em>before</em> generating. Generated clips match your video's shape by default. In 9:16, keep faces, products and text inside the <strong>safe zone</strong> — the center area that app buttons at the bottom and right edges don't cover.</p>
+      <h3 class="text-xl font-bold text-slate-900">Aspect ratio &amp; safe zones</h3>
+      <p class="mt-1.5 text-base leading-relaxed text-slate-600">Choose the shape <em>before</em> generating. Generated clips match your video's shape by default. In 9:16, keep faces, products and text inside the <strong>safe zone</strong> — the center area that app buttons at the bottom and right edges don't cover.</p>
       <div class="mt-4 flex items-end justify-center gap-6 rounded-xl bg-white p-4 ring-1 ring-slate-200">
         <div class="flex flex-col items-center gap-1.5">
           <div class="relative h-28 w-16 rounded-xl border-2 border-indigo-500 bg-indigo-50">
-            <div class="absolute inset-x-1.5 top-2 bottom-5 flex flex-col items-center justify-center rounded-md border border-dashed border-emerald-500 bg-emerald-50/60"><span class="text-[10px] font-extrabold text-indigo-700">9:16</span><span class="text-[8px] font-bold text-emerald-700">Safe</span></div>
-            <span class="absolute bottom-0.5 left-0 right-0 text-center text-[7px] font-semibold text-rose-500">App buttons</span></div>
-          <span class="text-[11px] text-slate-600">Reels / Shorts</span></div>
+            <div class="absolute inset-x-1.5 top-2 bottom-5 flex flex-col items-center justify-center rounded-md border border-dashed border-emerald-500 bg-emerald-50/60"><span class="text-xs font-extrabold text-indigo-700">9:16</span><span class="text-[10px] font-bold text-emerald-700">Safe</span></div>
+            <span class="absolute bottom-0.5 left-0 right-0 text-center text-[9px] font-semibold text-rose-500">App buttons</span></div>
+          <span class="text-sm text-slate-600">Reels / Shorts</span></div>
         <div class="flex flex-col items-center gap-1.5">
-          <div class="flex h-16 w-28 flex-col items-center justify-center rounded-xl border-2 border-slate-700 bg-slate-100"><span class="text-xs font-extrabold">16:9</span><span class="text-[9px] text-slate-500">Widescreen</span></div>
-          <span class="text-[11px] text-slate-600">YouTube / Slides</span></div>
+          <div class="flex h-16 w-28 flex-col items-center justify-center rounded-xl border-2 border-slate-700 bg-slate-100"><span class="text-base font-extrabold">16:9</span><span class="text-[11px] text-slate-500">Widescreen</span></div>
+          <span class="text-sm text-slate-600">YouTube / Slides</span></div>
       </div>
     </div>
     <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
-      <h3 class="text-base font-bold text-slate-900">Two ways to make AI video</h3>
+      <h3 class="text-xl font-bold text-slate-900">Two ways to make AI video</h3>
       <div class="mt-3 space-y-3">
-        <div class="rounded-xl bg-white p-3.5 ring-1 ring-slate-200"><span class="rounded-md bg-blue-100 px-2 py-0.5 text-[11px] font-bold text-blue-800">Text-to-Video</span><p class="mt-1.5 text-xs text-slate-600">AI invents the scene from your words. Best for stories, B-roll and clips with generated sound. <strong>3–15 seconds.</strong></p></div>
-        <div class="rounded-xl bg-white p-3.5 ring-1 ring-slate-200"><span class="rounded-md bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800">Image-to-Video (Animate)</span><p class="mt-1.5 text-xs text-slate-600">Upload a still and describe the motion. Best for products and consistent characters. <strong>3–10 seconds.</strong></p></div>
-        <p class="rounded-lg bg-indigo-50 px-3 py-2 text-[11px] text-indigo-900 ring-1 ring-indigo-200"><strong>Reference images:</strong> Vids accepts up to 7 "ingredient" images to keep a look consistent across shots.</p>
+        <div class="rounded-xl bg-white p-3.5 ring-1 ring-slate-200"><span class="rounded-md bg-blue-100 px-2 py-0.5 text-sm font-bold text-blue-800">Text-to-Video</span><p class="mt-1.5 text-base text-slate-600">AI invents the scene from your words. Best for stories, B-roll and clips with generated sound. <strong>3–15 seconds.</strong></p></div>
+        <div class="rounded-xl bg-white p-3.5 ring-1 ring-slate-200"><span class="rounded-md bg-emerald-100 px-2 py-0.5 text-sm font-bold text-emerald-800">Image-to-Video (Animate)</span><p class="mt-1.5 text-base text-slate-600">Upload a still and describe the motion. Best for products and consistent characters. <strong>3–10 seconds.</strong></p></div>
+        <p class="rounded-lg bg-indigo-50 px-3 py-2 text-sm text-indigo-900 ring-1 ring-indigo-200"><strong>Reference images:</strong> Vids accepts up to 7 "ingredient" images to keep a look consistent across shots.</p>
       </div>
     </div>
   </div>
@@ -240,46 +240,46 @@ main{padding:0!important;margin:0!important}
 <!-- MODULE 2 -->
 <section id="formula" class="scroll-mt-24 card sm:p-8">
   <div id="h-formula"></div>
-  <p class="mt-5 text-sm text-slate-700">A strong prompt answers six questions: who or what, doing what, where, seen how, in what look, and with what feeling. The AI guesses any part you skip — that's why short prompts look generic. <span class="text-xs text-slate-500">Click a card to highlight that part everywhere.</span></p>
+  <p class="mt-5 text-lg text-slate-700">A strong prompt answers six questions: who or what, doing what, where, seen how, in what look, and with what feeling. The AI guesses any part you skip — that's why short prompts look generic. <span class="text-base text-slate-500">Click a card to highlight that part everywhere.</span></p>
   <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3" id="six-cards"></div>
 
   <div class="mt-5 grid gap-3 md:grid-cols-3">
-    <div class="rounded-xl bg-slate-50 p-3 text-xs text-slate-700"><strong>Shot sizes:</strong> wide (whole scene), medium (waist up / whole object), close-up (face or detail), macro (extreme detail).</div>
-    <div class="rounded-xl bg-slate-50 p-3 text-xs text-slate-700"><strong>Camera moves:</strong> push-in (toward), pull-back (away), pan (turn left/right), tilt (up/down), still.</div>
-    <div class="rounded-xl bg-emerald-50 p-3 text-xs text-emerald-900"><strong>Safe choices:</strong> push-in, pull-back, slow pan, still camera. Orbits and fast moves warp subjects.</div>
+    <div class="rounded-xl bg-slate-50 p-3 text-base text-slate-700"><strong>Shot sizes:</strong> wide (whole scene), medium (waist up / whole object), close-up (face or detail), macro (extreme detail).</div>
+    <div class="rounded-xl bg-slate-50 p-3 text-base text-slate-700"><strong>Camera moves:</strong> push-in (toward), pull-back (away), pan (turn left/right), tilt (up/down), still.</div>
+    <div class="rounded-xl bg-emerald-50 p-3 text-base text-emerald-900"><strong>Safe choices:</strong> push-in, pull-back, slow pan, still camera. Orbits and fast moves warp subjects.</div>
   </div>
 
   <div class="mt-5 rounded-2xl border border-orange-200 bg-orange-50/60 p-4">
-    <h3 class="text-sm font-bold text-orange-950">Adding sound: an optional seventh line</h3>
-    <p class="mt-1 text-xs text-slate-700">Text-to-Video clips can include sound generated in sync when your prompt describes it. Google's <a class="underline" target="_blank" rel="noopener" href="https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1">Veo prompting guide</a> uses three labels:</p>
-    <div class="mt-2 grid gap-2 md:grid-cols-3 text-xs">
+    <h3 class="text-lg font-bold text-orange-950">Adding sound: an optional seventh line</h3>
+    <p class="mt-1 text-base text-slate-700">Text-to-Video clips can include sound generated in sync when your prompt describes it. Google's <a class="underline" target="_blank" rel="noopener" href="https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1">Veo prompting guide</a> uses three labels:</p>
+    <div class="mt-2 grid gap-2 md:grid-cols-3 text-base">
       <div class="rounded-xl bg-white p-3 ring-1 ring-orange-200"><strong>Dialogue</strong><br>Name the speaker, put the exact words in quotes.<br><em>The barista says, "Your latte is almost ready."</em></div>
       <div class="rounded-xl bg-white p-3 ring-1 ring-orange-200"><strong>SFX</strong><br>A sound tied to a visible action.<br><em>SFX: a crisp click as each domino lands.</em></div>
       <div class="rounded-xl bg-white p-3 ring-1 ring-orange-200"><strong>Ambient noise</strong><br>The background soundscape.<br><em>Ambient noise: soft rain and café chatter.</em></div>
     </div>
-    <p class="mt-2 text-[11px] text-slate-600">Keep spoken lines to one short sentence per clip. If words appear burned in as captions, add "no subtitles".</p>
+    <p class="mt-2 text-sm text-slate-600">Keep spoken lines to one short sentence per clip. If words appear burned in as captions, add "no subtitles".</p>
   </div>
 
   <div class="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
     <div class="flex flex-wrap items-center justify-between gap-3">
-      <h4 class="text-sm font-bold text-slate-900">Live comparison: weak vs. strong</h4>
+      <h4 class="text-lg font-bold text-slate-900">Live comparison: weak vs. strong</h4>
       <div class="inline-flex rounded-xl bg-slate-200/80 p-1">
-        <button type="button" id="cmp-weak-btn" onclick="switchComparison('weak')" class="rounded-lg px-3 py-1 text-xs font-semibold text-slate-700">Weak</button>
-        <button type="button" id="cmp-strong-btn" onclick="switchComparison('strong')" class="rounded-lg bg-white px-3 py-1 text-xs font-semibold text-indigo-700 shadow-sm">Strong 6-part</button>
+        <button type="button" id="cmp-weak-btn" onclick="switchComparison('weak')" class="rounded-lg px-3 py-1 text-base font-semibold text-slate-700">Weak</button>
+        <button type="button" id="cmp-strong-btn" onclick="switchComparison('strong')" class="rounded-lg bg-white px-3 py-1 text-base font-semibold text-indigo-700 shadow-sm">Strong 6-part</button>
       </div>
     </div>
     <div id="cmp-weak-panel" class="mt-4 hidden rounded-xl border border-rose-200 bg-white p-4">
-      <div class="text-xs font-bold uppercase text-rose-600">Weak (2 of 6 parts)</div>
-      <p class="mt-2 text-base font-medium">"<span class="p6-token" data-part="subject">A candle</span> on <span class="p6-token" data-part="setting">a table</span>."</p>
-      <p class="mt-3 text-xs text-slate-600">No action, camera, style or mood — the AI guesses everything and returns a generic stock-looking clip.</p>
+      <div class="text-base font-bold uppercase text-rose-600">Weak (2 of 6 parts)</div>
+      <p class="mt-2 text-xl font-medium">"<span class="p6-token" data-part="subject">A candle</span> on <span class="p6-token" data-part="setting">a table</span>."</p>
+      <p class="mt-3 text-base text-slate-600">No action, camera, style or mood — the AI guesses everything and returns a generic stock-looking clip.</p>
     </div>
     <div id="cmp-strong-panel" class="mt-4 rounded-xl border border-emerald-200 bg-white p-4">
-      <div class="text-xs font-bold uppercase text-emerald-700">Strong (all 6 parts)</div>
+      <div class="text-base font-bold uppercase text-emerald-700">Strong (all 6 parts)</div>
       <div id="ex-candle" class="mt-2"></div>
     </div>
   </div>
 
-  <h3 class="mt-6 text-base font-bold text-slate-900">Two worked examples</h3>
+  <h3 class="mt-6 text-xl font-bold text-slate-900">Two worked examples</h3>
   <div class="mt-3 grid gap-4 lg:grid-cols-2">
     <div id="ex1" class="rounded-2xl border border-slate-200 p-4"></div>
     <div id="ex2" class="rounded-2xl border border-slate-200 p-4"></div>
@@ -290,37 +290,37 @@ main{padding:0!important;margin:0!important}
 <section id="meta" class="scroll-mt-24 card sm:p-8">
   <div id="h-meta"></div>
   <div class="mt-5 rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-white p-5">
-    <p class="text-sm leading-relaxed text-slate-700"><strong>Meta-prompting</strong> means asking a text AI (Gemini, Claude or ChatGPT) to turn your rough idea into a beat plan, ready-to-paste video prompts and a script. You are the <strong>producer</strong>; the text AI is your <strong>screenwriter</strong>; Google Vids is your <strong>film crew</strong>.</p>
-    <div class="mt-3 grid gap-2 md:grid-cols-3 text-xs">
+    <p class="text-lg leading-relaxed text-slate-700"><strong>Meta-prompting</strong> means asking a text AI (Gemini, Claude or ChatGPT) to turn your rough idea into a beat plan, ready-to-paste video prompts and a script. You are the <strong>producer</strong>; the text AI is your <strong>screenwriter</strong>; Google Vids is your <strong>film crew</strong>.</p>
+    <div class="mt-3 grid gap-2 md:grid-cols-3 text-base">
       <div class="rounded-xl bg-white p-3 ring-1 ring-indigo-100"><strong>It supplies the vocabulary.</strong> Camera and lighting terms you don't know yet.</div>
       <div class="rounded-xl bg-white p-3 ring-1 ring-indigo-100"><strong>It applies the rules every time:</strong> 3 beats, 6 parts, one motion, 30–35 words.</div>
       <div class="rounded-xl bg-white p-3 ring-1 ring-indigo-100"><strong>It saves quota.</strong> Rewriting in a text AI is free; every Vids generation uses your monthly seconds.</div>
     </div>
   </div>
 
-  <h3 class="mt-6 text-sm font-bold uppercase tracking-wider text-slate-500">The 4-step workflow</h3>
+  <h3 class="mt-6 text-lg font-bold uppercase tracking-wider text-slate-500">The 4-step workflow</h3>
   <ol class="mt-3 grid gap-3 md:grid-cols-4" id="wf-steps"></ol>
 
-  <h3 class="mt-6 text-sm font-bold uppercase tracking-wider text-slate-500">What goes in your brief</h3>
+  <h3 class="mt-6 text-lg font-bold uppercase tracking-wider text-slate-500">What goes in your brief</h3>
   <div class="mt-2 overflow-x-auto"><table class="tbl" id="brief-table"></table></div>
 
   <div class="mt-6 rounded-xl border border-indigo-200/80 bg-white p-4">
-    <div class="flex items-center justify-between gap-2"><span class="text-xs font-bold uppercase tracking-wider text-indigo-700">Universal meta-prompt template</span>
-      <button type="button" onclick="copyTextById('universal-meta-prompt')" class="rounded-lg bg-indigo-600 px-3 py-1 text-xs font-semibold text-white hover:bg-indigo-700">Copy Template</button></div>
+    <div class="flex items-center justify-between gap-2"><span class="text-base font-bold uppercase tracking-wider text-indigo-700">Universal meta-prompt template</span>
+      <button type="button" onclick="copyTextById('universal-meta-prompt')" class="rounded-lg bg-indigo-600 px-3 py-1 text-base font-semibold text-white hover:bg-indigo-700">Copy Template</button></div>
     <p id="universal-meta-prompt" class="copybox mt-2"></p>
   </div>
 
   <details class="group mt-3 rounded-xl border border-orange-200 bg-orange-50/60 p-4">
-    <summary class="flex cursor-pointer list-none items-center justify-between text-xs font-bold uppercase tracking-wider text-orange-800"><span>Ready-made for class: mango kulfi meta-prompt</span><span class="text-orange-500 transition group-open:rotate-180">▼</span></summary>
-    <div class="mt-3 flex items-center justify-between gap-2"><span class="text-xs text-slate-600">Template already filled in. Paste it into Claude, Gemini or ChatGPT.</span><button type="button" onclick="copyTextById('kulfi-meta')" class="rounded-lg bg-orange-600 px-3 py-1 text-xs font-semibold text-white hover:bg-orange-700">Copy</button></div>
+    <summary class="flex cursor-pointer list-none items-center justify-between text-base font-bold uppercase tracking-wider text-orange-800"><span>Ready-made for class: mango kulfi meta-prompt</span><span class="text-orange-500 transition group-open:rotate-180">▼</span></summary>
+    <div class="mt-3 flex items-center justify-between gap-2"><span class="text-base text-slate-600">Template already filled in. Paste it into Claude, Gemini or ChatGPT.</span><button type="button" onclick="copyTextById('kulfi-meta')" class="rounded-lg bg-orange-600 px-3 py-1 text-base font-semibold text-white hover:bg-orange-700">Copy</button></div>
     <p id="kulfi-meta" class="copybox mt-2"></p>
   </details>
 
   <details class="group mt-4 rounded-2xl border border-slate-200 p-4">
-    <summary class="flex cursor-pointer list-none items-center justify-between text-sm font-bold text-slate-900"><span>Show the finished example (reveal after you have built it live)</span><span class="text-slate-400 transition group-open:rotate-180">▼</span></summary>
+    <summary class="flex cursor-pointer list-none items-center justify-between text-lg font-bold text-slate-900"><span>Show the finished example (reveal after you have built it live)</span><span class="text-slate-400 transition group-open:rotate-180">▼</span></summary>
   
   <div class="mt-3 grid gap-3 lg:grid-cols-2">
-    <div class="rounded-2xl border border-slate-200 p-4 text-xs text-slate-700">
+    <div class="rounded-2xl border border-slate-200 p-4 text-base text-slate-700">
       <div><strong>Rough idea:</strong> "I sell mango kulfi at a weekend market and want a reel."</div>
       <div class="mt-2"><strong>Brief added to the template:</strong> mango kulfi from a weekend market stall, Instagram Reel, 9:16 vertical, families looking for a weekend treat, visit the stall this Saturday, bright and festive, voiceover and upbeat music.</div>
       <div class="mt-2"><strong>Beat plan:</strong> Hook — a frosty kulfi with one drop sliding down. Detail — close-up of the creamy texture. Ending — kulfi held up at the stall, then an end card.</div>
@@ -329,8 +329,8 @@ main{padding:0!important;margin:0!important}
     </div>
     <div class="space-y-3">
       <div id="ex-kulfi" class="rounded-2xl border border-slate-200 p-4"></div>
-      <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><div class="flex justify-between"><span class="text-xs font-bold uppercase text-slate-600">Voiceover (31 words)</span><button type="button" onclick="copyTextById('kulfi-vo')" class="rounded-lg bg-white px-2.5 py-1 text-xs font-semibold ring-1 ring-slate-200 hover:bg-indigo-50">Copy</button></div>
-        <p id="kulfi-vo" class="mt-2 text-xs text-slate-800">Summer just found its sweetest shortcut. Real mango, slow-churned and frozen on a stick: creamy, cold, and gone way too fast. Find us this Saturday at Market Lane, ten to four.</p></div>
+      <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><div class="flex justify-between"><span class="text-base font-bold uppercase text-slate-600">Voiceover (31 words)</span><button type="button" onclick="copyTextById('kulfi-vo')" class="rounded-lg bg-white px-2.5 py-1 text-base font-semibold ring-1 ring-slate-200 hover:bg-indigo-50">Copy</button></div>
+        <p id="kulfi-vo" class="mt-2 text-base text-slate-800">Summer just found its sweetest shortcut. Real mango, slow-churned and frozen on a stick: creamy, cold, and gone way too fast. Find us this Saturday at Market Lane, ten to four.</p></div>
     </div>
   </div>
 
@@ -340,8 +340,8 @@ main{padding:0!important;margin:0!important}
 <!-- MODULE 4: DEMO 1 -->
 <section id="demo1" class="scroll-mt-24 card sm:p-8">
   <div id="h-demo1"></div>
-  <div class="mt-4 grid gap-3 sm:grid-cols-2"><div class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/60 p-3.5 text-xs text-indigo-950"><span class="inline-block rounded-md bg-indigo-600 px-2 py-0.5 text-[10px] font-extrabold text-white">STEP 1 • GIVE TO CLAUDE / GEMINI / CHATGPT</span><p class="mt-1.5">A short request with your topic filled in. The AI expands it into full prompts. Paste this into a chat window, not into Vids.</p></div><div class="rounded-2xl border-2 border-emerald-200 bg-emerald-50/60 p-3.5 text-xs text-emerald-950"><span class="inline-block rounded-md bg-emerald-600 px-2 py-0.5 text-[10px] font-extrabold text-white">STEP 2 • PASTE INTO GOOGLE VIDS</span><p class="mt-1.5">The finished prompt, ready to use as written. This is what the AI should hand back from Step 1. Every demo box says exactly where it goes.</p></div></div>
-  <p class="mt-4 text-sm text-slate-700">Same 15 seconds, two ways to add sound. <strong>A</strong> adds voiceover and music after the video. <strong>B</strong> generates dialogue and sound effects together with the video so they land in sync.</p>
+  <div class="mt-4 grid gap-3 sm:grid-cols-2"><div class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/60 p-3.5 text-base text-indigo-950"><span class="inline-block rounded-md bg-indigo-600 px-2 py-0.5 text-xs font-extrabold text-white">STEP 1 • GIVE TO CLAUDE / GEMINI / CHATGPT</span><p class="mt-1.5">A short request with your topic filled in. The AI expands it into full prompts. Paste this into a chat window, not into Vids.</p></div><div class="rounded-2xl border-2 border-emerald-200 bg-emerald-50/60 p-3.5 text-base text-emerald-950"><span class="inline-block rounded-md bg-emerald-600 px-2 py-0.5 text-xs font-extrabold text-white">STEP 2 • PASTE INTO GOOGLE VIDS</span><p class="mt-1.5">The finished prompt, ready to use as written. This is what the AI should hand back from Step 1. Every demo box says exactly where it goes.</p></div></div>
+  <p class="mt-4 text-lg text-slate-700">Same 15 seconds, two ways to add sound. <strong>A</strong> adds voiceover and music after the video. <strong>B</strong> generates dialogue and sound effects together with the video so they land in sync.</p>
   <div class="mt-3 overflow-x-auto"><table class="tbl">
     <tr><th></th><th>A: sound added after</th><th>B: sound generated in sync</th></tr>
     <tr><td>How</td><td>Generate clips, then add voiceover + music tracks</td><td>Describe dialogue, SFX and ambient noise in the prompt</td></tr>
@@ -353,8 +353,8 @@ main{padding:0!important;margin:0!important}
 
   <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3" id="d1-concepts"></div>
   <div class="instructor-only mt-5 rounded-2xl border-2 border-amber-300 bg-amber-50 p-4">
-    <div class="text-xs font-bold uppercase text-amber-800">Instructor notes</div>
-    <ul class="mt-2 list-disc space-y-1 pl-4 text-xs text-amber-950">
+    <div class="text-base font-bold uppercase text-amber-800">Instructor notes</div>
+    <ul class="mt-2 list-disc space-y-1 pl-4 text-base text-amber-950">
       <li>Build one option from each of A and B live; play one more pre-made. Suggested: B1 live (lip-sync), B2 as the reliable backup, B3 pre-made as "what happens when you break the rule".</li>
       <li>Set Shot 1 to 7 seconds for A; Extend adds more; trim to 15 on the timeline.</li>
       <li>Rehearse B: if your account can't make 15 seconds, generate 8 and Extend, and check whether sound carries across the extension (unconfirmed).</li>
@@ -362,26 +362,26 @@ main{padding:0!important;margin:0!important}
     </ul>
   </div>
 
-  <h3 class="mt-6 text-lg font-bold text-slate-900">Sound added after: voiceover and music (16:9)</h3>
-  <p class="mt-1 text-xs text-slate-600">Pick one option. A1 is the safest live build; A3 looks the most cinematic. Each option gives you Step 1 (the request for the AI) and Step 2 (the prompts for Vids).</p>
+  <h3 class="mt-6 text-2xl font-bold text-slate-900">Sound added after: voiceover and music (16:9)</h3>
+  <p class="mt-1 text-base text-slate-600">Pick one option. A1 is the safest live build; A3 looks the most cinematic. Each option gives you Step 1 (the request for the AI) and Step 2 (the prompts for Vids).</p>
   <div class="mt-3 flex flex-wrap gap-2" id="a-tabs"></div>
   <div id="a-panel" class="mt-3"></div>
 
-  <h3 class="mt-8 text-lg font-bold text-slate-900">Sound generated in sync: dialogue and effects (9:16)</h3>
-  <p class="mt-1 text-xs text-slate-600">Pick one option. Each gives you Step 1 (the request for the AI) and Step 2 (one prompt for Vids). If your account can't make 15 seconds, generate 8 and Extend. Skip the voiceover; add music only if it helps, very low.</p>
-  <p class="mt-2 rounded-lg bg-orange-50 p-2 text-xs text-orange-950 ring-1 ring-orange-200"><strong>Point out:</strong> lips match the words; each sound lands on its action; the ambient layer sits quietly under foreground sounds.</p>
+  <h3 class="mt-8 text-2xl font-bold text-slate-900">Sound generated in sync: dialogue and effects (9:16)</h3>
+  <p class="mt-1 text-base text-slate-600">Pick one option. Each gives you Step 1 (the request for the AI) and Step 2 (one prompt for Vids). If your account can't make 15 seconds, generate 8 and Extend. Skip the voiceover; add music only if it helps, very low.</p>
+  <p class="mt-2 rounded-lg bg-orange-50 p-2 text-base text-orange-950 ring-1 ring-orange-200"><strong>Point out:</strong> lips match the words; each sound lands on its action; the ambient layer sits quietly under foreground sounds.</p>
   <div class="mt-3 flex flex-wrap gap-2" id="b-tabs"></div>
   <div id="b-panel" class="mt-3"></div>
 
-  <h3 class="mt-8 text-lg font-bold text-slate-900">After the AI answers: check it, then fix it</h3>
-  <p class="mt-1 text-xs text-slate-600">Use these with whichever demo you build. Run the checklist on the AI's answer before pasting into Vids. If a clip comes out wrong, paste the matching follow-up back to the AI.</p>
+  <h3 class="mt-8 text-2xl font-bold text-slate-900">After the AI answers: check it, then fix it</h3>
+  <p class="mt-1 text-base text-slate-600">Use these with whichever demo you build. Run the checklist on the AI's answer before pasting into Vids. If a clip comes out wrong, paste the matching follow-up back to the AI.</p>
   <div class="mt-6 grid gap-4 lg:grid-cols-2">
     <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4">
-      <h3 class="text-sm font-bold text-emerald-950">Check the AI's answer before you open Vids</h3>
-      <ul id="review-list" class="mt-2 space-y-2 text-xs text-slate-700"></ul>
+      <h3 class="text-lg font-bold text-emerald-950">Check the AI's answer before you open Vids</h3>
+      <ul id="review-list" class="mt-2 space-y-2 text-base text-slate-700"></ul>
     </div>
     <div class="rounded-2xl border border-slate-200 p-4">
-      <h3 class="text-sm font-bold text-slate-900">Follow-up prompts that fix common problems</h3>
+      <h3 class="text-lg font-bold text-slate-900">Follow-up prompts that fix common problems</h3>
       <div id="fix-list" class="mt-2 space-y-2"></div>
     </div>
   </div>
@@ -391,8 +391,8 @@ main{padding:0!important;margin:0!important}
 <section id="demo2" class="scroll-mt-24 card sm:p-8">
   <div id="h-demo2"></div>
   <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" id="d2-concepts"></div>
-  <h3 class="mt-6 text-sm font-bold uppercase tracking-wider text-slate-500">How to run it in Vids</h3>
-  <ol class="mt-2 list-decimal space-y-1 pl-5 text-xs text-slate-700">
+  <h3 class="mt-6 text-lg font-bold uppercase tracking-wider text-slate-500">How to run it in Vids</h3>
+  <ol class="mt-2 list-decimal space-y-1 pl-5 text-base text-slate-700">
     <li>Open the AI video panel and click <strong>Animate</strong>.</li>
     <li>Choose <strong>Landscape</strong> or <strong>Portrait</strong> to match the still.</li>
     <li>Click <strong>Add image</strong> and choose the cheesecake still (.jpg or .png).</li>
@@ -400,19 +400,19 @@ main{padding:0!important;margin:0!important}
     <li>Hover over the result and click <strong>Insert</strong>. If it warps, use the backup prompt.</li>
   </ol>
   <div class="mt-5 rounded-2xl border border-indigo-100 bg-indigo-50/50 p-4">
-    <div class="flex justify-between gap-2"><span class="text-xs font-bold uppercase text-indigo-700">Step 1 • Give to Claude (attach your photo first)</span><button type="button" onclick="copyTextById('d2-meta')" class="rounded-lg bg-white px-2.5 py-1 text-xs font-semibold text-indigo-700 ring-1 ring-indigo-200">Copy</button></div>
+    <div class="flex justify-between gap-2"><span class="text-base font-bold uppercase text-indigo-700">Step 1 • Give to Claude (attach your photo first)</span><button type="button" onclick="copyTextById('d2-meta')" class="rounded-lg bg-white px-2.5 py-1 text-base font-semibold text-indigo-700 ring-1 ring-indigo-200">Copy</button></div>
     <p id="d2-meta" class="copybox mt-2">Look at this product photo. Write 2 image-to-video prompts for Google Vids Animate using the 6-part formula (Subject, Action, Setting, Camera, Style, Mood). The photo already shows the product, so focus on Action, Camera and Mood. Use ONE slow, realistic motion per prompt (no hands or forks). Option 1: a slow food or product motion. Option 2: camera movement only, a slow push-in. Do not include text, logos or brand names.</p>
   </div>
   <div class="mt-4 grid gap-4 lg:grid-cols-2" id="d2-prompts"></div>
-  <p class="mt-3 text-xs text-slate-600">Animate clips run 3–10 seconds. For a full 15 seconds, add a second angle or Extend for Beat 2, then put the brand name and offer on an end card made in Vids.</p>
+  <p class="mt-3 text-base text-slate-600">Animate clips run 3–10 seconds. For a full 15 seconds, add a second angle or Extend for Beat 2, then put the brand name and offer on an end card made in Vids.</p>
 </section>
 
 <!-- MODULE 6: AVATAR -->
 <section id="demo3" class="scroll-mt-24 card sm:p-8">
   <div id="h-demo3"></div>
   <div class="mt-5 grid gap-3 sm:grid-cols-2" id="d3-concepts"></div>
-  <h3 class="mt-6 text-sm font-bold uppercase tracking-wider text-slate-500">How to run it in Vids</h3>
-  <ol class="mt-2 list-decimal space-y-1 pl-5 text-xs text-slate-700">
+  <h3 class="mt-6 text-lg font-bold uppercase tracking-wider text-slate-500">How to run it in Vids</h3>
+  <ol class="mt-2 list-decimal space-y-1 pl-5 text-base text-slate-700">
     <li>Click <strong>AI avatar</strong> in the sidebar.</li>
     <li>Hover over avatars to hear each voice, then click <strong>Select</strong>.</li>
     <li>Paste the script. Optionally type "[" to add tone tags.</li>
@@ -420,38 +420,38 @@ main{padding:0!important;margin:0!important}
     <li>Generate the B-roll from the AI video panel, <strong>Insert</strong> it, and drag it so it runs 0:05–0:10.</li>
   </ol>
   <div class="mt-5 rounded-2xl border border-indigo-100 bg-indigo-50/50 p-4">
-    <div class="flex justify-between gap-2"><span class="text-xs font-bold uppercase text-indigo-700">Step 1 • Give to Claude / Gemini / ChatGPT</span><button type="button" onclick="copyTextById('d3-meta')" class="rounded-lg bg-white px-2.5 py-1 text-xs font-semibold text-indigo-700 ring-1 ring-indigo-200">Copy</button></div>
+    <div class="flex justify-between gap-2"><span class="text-base font-bold uppercase text-indigo-700">Step 1 • Give to Claude / Gemini / ChatGPT</span><button type="button" onclick="copyTextById('d3-meta')" class="rounded-lg bg-white px-2.5 py-1 text-base font-semibold text-indigo-700 ring-1 ring-indigo-200">Copy</button></div>
     <p id="d3-meta" class="copybox mt-2">Act as a tech YouTuber. Write a conversational 15-second explainer script (strictly 30–35 words, 3 short sentences: Hook, Detail, Ending) about the Google Pixel's low-light camera. Make no personal-experience claims (no "I tested it"). Then write 2 matching B-roll video prompts using the 6-part formula (Subject, Action, Setting, Camera, Style, Mood) with one smooth camera movement per clip.</p>
   </div>
   <div class="mt-4 grid gap-4 lg:grid-cols-2">
     <div class="rounded-2xl border border-emerald-200 bg-emerald-50/40 p-4">
-      <div class="flex justify-between gap-2"><span class="text-xs font-bold uppercase text-emerald-800">AI avatar script (33 words)</span><button type="button" onclick="copyTextById('d3-script')" class="rounded-lg bg-emerald-700 px-3 py-1 text-xs font-semibold text-white">Copy</button></div>
-      <p id="d3-script" class="mt-2 text-sm text-slate-800">Looking for a phone that handles dim lighting? The Google Pixel's camera includes Night Sight, a mode designed to brighten dark scenes. If photos matter most to you, it's worth a closer look.</p>
+      <div class="flex justify-between gap-2"><span class="text-base font-bold uppercase text-emerald-800">AI avatar script (33 words)</span><button type="button" onclick="copyTextById('d3-script')" class="rounded-lg bg-emerald-700 px-3 py-1 text-base font-semibold text-white">Copy</button></div>
+      <p id="d3-script" class="mt-2 text-lg text-slate-800">Looking for a phone that handles dim lighting? The Google Pixel's camera includes Night Sight, a mode designed to brighten dark scenes. If photos matter most to you, it's worth a closer look.</p>
     </div>
     <div id="d3-broll" class="rounded-2xl border border-slate-200 p-4"></div>
   </div>
-  <p class="mt-3 rounded-lg bg-rose-50 p-2 text-xs text-rose-900 ring-1 ring-rose-200"><strong>Disclosure:</strong> add a small "AI presenter" label in a corner or on the end card.</p>
+  <p class="mt-3 rounded-lg bg-rose-50 p-2 text-base text-rose-900 ring-1 ring-rose-200"><strong>Disclosure:</strong> add a small "AI presenter" label in a corner or on the end card.</p>
 </section>
 
 <!-- MODULE 7: ETHICS -->
 <section id="ethics" class="scroll-mt-24 card sm:p-8">
   <div id="h-ethics"></div>
   <div class="mt-5 grid gap-3 sm:grid-cols-3">
-    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-xs font-bold text-rose-700">1. Likeness &amp; consent</div><p class="mt-1.5 text-xs text-slate-600">Never animate or depict real people (coworkers, customers, celebrities, children) without explicit permission.</p></div>
-    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-xs font-bold text-indigo-700">2. Clear disclosure</div><p class="mt-1.5 text-xs text-slate-600">Label AI visuals, especially avatars, in ads, reviews and client work. An avatar never poses as a real customer.</p></div>
-    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-xs font-bold text-amber-800">3. Brands, copyright &amp; privacy</div><p class="mt-1.5 text-xs text-slate-600">No trademarked logos or brand lettering. Never upload confidential files into AI tools.</p></div>
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-base font-bold text-rose-700">1. Likeness &amp; consent</div><p class="mt-1.5 text-base text-slate-600">Never animate or depict real people (coworkers, customers, celebrities, children) without explicit permission.</p></div>
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-base font-bold text-indigo-700">2. Clear disclosure</div><p class="mt-1.5 text-base text-slate-600">Label AI visuals, especially avatars, in ads, reviews and client work. An avatar never poses as a real customer.</p></div>
+    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-base font-bold text-amber-800">3. Brands, copyright &amp; privacy</div><p class="mt-1.5 text-base text-slate-600">No trademarked logos or brand lettering. Never upload confidential files into AI tools.</p></div>
   </div>
   <div class="instructor-only mt-5 rounded-2xl border-2 border-amber-300 bg-amber-50 p-4">
-    <div class="text-xs font-bold uppercase text-amber-800">Discussion prompts</div>
-    <ul class="mt-2 list-disc space-y-1 pl-4 text-xs text-amber-950">
+    <div class="text-base font-bold uppercase text-amber-800">Discussion prompts</div>
+    <ul class="mt-2 list-disc space-y-1 pl-4 text-base text-amber-950">
       <li>Vote by show of hands on each scenario, then click to reveal.</li>
       <li>Ask: why does the avatar in the AI Avatar demo say "worth a closer look" instead of "I've been testing it all week"?</li>
       <li>Close with the 3-Question Publish Check so everyone uses it in the hands-on build.</li>
     </ul>
   </div>
-  <div class="mt-6 flex flex-wrap items-center justify-between gap-2"><h3 class="text-base font-bold">Green, Yellow or Red light?</h3><span class="text-xs text-slate-500">Vote, then click a card for the verdict</span></div>
+  <div class="mt-6 flex flex-wrap items-center justify-between gap-2"><h3 class="text-xl font-bold">Green, Yellow or Red light?</h3><span class="text-base text-slate-500">Vote, then click a card for the verdict</span></div>
   <div class="mt-3 grid gap-3 sm:grid-cols-2" id="scenarios"></div>
-  <div class="mt-6 rounded-2xl border border-indigo-200 bg-indigo-50/70 p-4 text-xs text-indigo-950">
+  <div class="mt-6 rounded-2xl border border-indigo-200 bg-indigo-50/70 p-4 text-base text-indigo-950">
     <div class="font-bold uppercase tracking-wider text-indigo-700">3-Question Publish Check</div>
     <div class="mt-2 grid gap-2 sm:grid-cols-3">
       <div class="rounded-xl bg-white p-2.5 ring-1 ring-indigo-100"><strong>1.</strong> Do I have rights or consent for every face and brand shown?</div>
@@ -465,7 +465,7 @@ main{padding:0!important;margin:0!important}
 <section id="recap" class="scroll-mt-24 card sm:p-8">
   <div id="h-recap"></div>
   <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5" id="golden"></div>
-  <div class="mt-5 rounded-2xl border border-violet-200 bg-violet-50/70 p-4 text-xs leading-relaxed text-violet-950">
+  <div class="mt-5 rounded-2xl border border-violet-200 bg-violet-50/70 p-4 text-base leading-relaxed text-violet-950">
     <div class="font-bold text-violet-900">"Generate 3, Keep 1" &amp; quota awareness</div>
     <ul class="mt-1 list-disc space-y-1 pl-4">
       <li>First-try flickers are normal. Don't burn through your monthly seconds at random.</li>
@@ -481,66 +481,66 @@ main{padding:0!important;margin:0!important}
 <!-- PART 2 LAB -->
 <section id="lab" class="scroll-mt-24 card sm:p-8">
   <div id="h-lab"></div>
-  <h3 class="mt-5 text-base font-bold text-slate-900">Lab setup — everyone does this first</h3>
+  <h3 class="mt-5 text-xl font-bold text-slate-900">Lab setup — everyone does this first</h3>
   <ol class="mt-2 space-y-2" id="setup-list"></ol>
 
-  <h3 class="mt-6 text-base font-bold text-slate-900">Google Vids reference card</h3>
+  <h3 class="mt-6 text-xl font-bold text-slate-900">Google Vids reference card</h3>
   <div class="mt-2 overflow-x-auto"><table class="tbl" id="ref-table"></table></div>
-  <p class="mt-2 text-[11px] text-slate-500">Steps per Google's help pages for
+  <p class="mt-2 text-sm text-slate-500">Steps per Google's help pages for
     <a class="underline" target="_blank" rel="noopener" href="https://support.google.com/docs/answer/16143507?hl=en">AI video clips</a>,
     <a class="underline" target="_blank" rel="noopener" href="https://support.google.com/docs/answer/15070345?hl=en">voiceovers</a>,
     <a class="underline" target="_blank" rel="noopener" href="https://support.google.com/docs/answer/16334946?hl=en">AI avatars</a>,
     <a class="underline" target="_blank" rel="noopener" href="https://support.google.com/docs/answer/16855124?hl=en">music</a> and
     <a class="underline" target="_blank" rel="noopener" href="https://support.google.com/docs/answer/14999865">audio tracks</a>.</p>
 
-  <h3 class="mt-6 text-base font-bold text-slate-900">The lab in six stages</h3>
+  <h3 class="mt-6 text-xl font-bold text-slate-900">The lab in six stages</h3>
   <ol class="mt-2 grid gap-2 md:grid-cols-2 lg:grid-cols-3" id="stage-list"></ol>
 
   <div class="mt-6 flex flex-wrap items-center justify-between gap-3">
-    <div><h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Choose 1 track &amp; follow its guide</h3><p class="mt-0.5 text-xs text-slate-500">Pick your own subject — don't copy the demo items.</p></div>
-    <button type="button" id="toggle-all-tracks-btn" onclick="toggleAllTracks()" class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-indigo-50">Expand All Tracks</button>
+    <div><h3 class="text-lg font-bold uppercase tracking-wider text-slate-500">Choose 1 track &amp; follow its guide</h3><p class="mt-0.5 text-base text-slate-500">Pick your own subject — don't copy the demo items.</p></div>
+    <button type="button" id="toggle-all-tracks-btn" onclick="toggleAllTracks()" class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-base font-semibold text-slate-700 hover:bg-indigo-50">Expand All Tracks</button>
   </div>
   <div class="mt-4 space-y-4" id="tracks"></div>
 
   <div class="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4">
-    <h3 class="text-sm font-bold text-emerald-950">Final check before you export</h3>
-    <ul id="final-list" class="mt-2 grid gap-2 text-xs text-slate-700 md:grid-cols-2"></ul>
+    <h3 class="text-lg font-bold text-emerald-950">Final check before you export</h3>
+    <ul id="final-list" class="mt-2 grid gap-2 text-base text-slate-700 md:grid-cols-2"></ul>
   </div>
 </section>
 
 <!-- META-PROMPT BUILDER -->
 <section id="meta-builder" class="scroll-mt-24 card sm:p-8">
   <span class="pill bg-indigo-50 text-indigo-700">Tool</span>
-  <h2 class="mt-2 text-2xl font-extrabold text-slate-900">✨ Meta-Prompt Builder</h2>
-  <p class="mt-1 text-sm text-slate-600">Fill in your brief, copy the result, and paste it into Gemini, Claude or ChatGPT. Then review it with the checklist at the end of the Two Ways to Add Sound section.</p>
+  <h2 class="mt-2 text-4xl font-extrabold text-slate-900">✨ Meta-Prompt Builder</h2>
+  <p class="mt-1 text-lg text-slate-600">Fill in your brief, copy the result, and paste it into Gemini, Claude or ChatGPT. Then review it with the checklist at the end of the Two Ways to Add Sound section.</p>
   <div class="mt-4 grid gap-4 lg:grid-cols-2">
     <div class="space-y-3 rounded-xl border border-slate-200 bg-white p-4">
-      <div><label for="mp-track" class="block text-[11px] font-bold uppercase text-slate-600">Track</label>
-        <select id="mp-track" onchange="buildMetaPrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs">
+      <div><label for="mp-track" class="block text-sm font-bold uppercase text-slate-600">Track</label>
+        <select id="mp-track" onchange="buildMetaPrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base">
           <option value="story">Story: sound added after (voiceover + music)</option>
           <option value="sync">Story: sound generated in sync</option>
           <option value="product">2 — Product / dessert hero ad (Animate)</option>
           <option value="review">3 — 15-second review (AI avatar + B-roll)</option>
           <option value="wild">4 — Wildcard</option></select></div>
-      <div><label for="mp-subject" class="block text-[11px] font-bold uppercase text-slate-600">Topic or product</label>
-        <input id="mp-subject" oninput="buildMetaPrompt()" placeholder="e.g., mango kulfi from a weekend market stall" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs" /></div>
+      <div><label for="mp-subject" class="block text-sm font-bold uppercase text-slate-600">Topic or product</label>
+        <input id="mp-subject" oninput="buildMetaPrompt()" placeholder="e.g., mango kulfi from a weekend market stall" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base" /></div>
       <div class="grid gap-3 sm:grid-cols-2">
-        <div><label for="mp-ratio" class="block text-[11px] font-bold uppercase text-slate-600">Platform &amp; shape</label>
-          <select id="mp-ratio" onchange="buildMetaPrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs"><option value="Instagram Reels / YouTube Shorts, in 9:16 vertical">Reels / Shorts — 9:16</option><option value="YouTube or a slide deck, in 16:9 widescreen">YouTube / slides — 16:9</option></select></div>
-        <div><label for="mp-mood" class="block text-[11px] font-bold uppercase text-slate-600">Look &amp; feel</label>
-          <select id="mp-mood" onchange="buildMetaPrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs"><option>warm, cozy and appetizing</option><option>bright, colorful and festive</option><option>sleek, modern and premium</option><option>calm, peaceful and cinematic</option><option>playful and funny</option></select></div>
+        <div><label for="mp-ratio" class="block text-sm font-bold uppercase text-slate-600">Platform &amp; shape</label>
+          <select id="mp-ratio" onchange="buildMetaPrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base"><option value="Instagram Reels / YouTube Shorts, in 9:16 vertical">Reels / Shorts — 9:16</option><option value="YouTube or a slide deck, in 16:9 widescreen">YouTube / slides — 16:9</option></select></div>
+        <div><label for="mp-mood" class="block text-sm font-bold uppercase text-slate-600">Look &amp; feel</label>
+          <select id="mp-mood" onchange="buildMetaPrompt()" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base"><option>warm, cozy and appetizing</option><option>bright, colorful and festive</option><option>sleek, modern and premium</option><option>calm, peaceful and cinematic</option><option>playful and funny</option></select></div>
       </div>
-      <div><label for="mp-aud" class="block text-[11px] font-bold uppercase text-slate-600">Audience</label>
-        <input id="mp-aud" oninput="buildMetaPrompt()" placeholder="e.g., families looking for a weekend treat" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs" /></div>
-      <div><label for="mp-cta" class="block text-[11px] font-bold uppercase text-slate-600">Call to action</label>
-        <input id="mp-cta" oninput="buildMetaPrompt()" placeholder="e.g., visit the stall this Saturday" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs" /></div>
+      <div><label for="mp-aud" class="block text-sm font-bold uppercase text-slate-600">Audience</label>
+        <input id="mp-aud" oninput="buildMetaPrompt()" placeholder="e.g., families looking for a weekend treat" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base" /></div>
+      <div><label for="mp-cta" class="block text-sm font-bold uppercase text-slate-600">Call to action</label>
+        <input id="mp-cta" oninput="buildMetaPrompt()" placeholder="e.g., visit the stall this Saturday" class="mt-1 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base" /></div>
     </div>
     <div class="flex flex-col justify-between rounded-xl bg-slate-900 p-4 text-slate-100">
-      <div><span class="text-[11px] font-bold uppercase text-indigo-300">Your meta-prompt</span>
-        <p id="mp-output" class="mt-2 font-mono text-xs leading-relaxed text-slate-200"></p></div>
+      <div><span class="text-sm font-bold uppercase text-indigo-300">Your meta-prompt</span>
+        <p id="mp-output" class="mt-2 font-mono text-base leading-relaxed text-slate-200"></p></div>
       <div class="mt-4 flex gap-2">
-        <button type="button" onclick="copyTextById('mp-output')" class="flex-1 rounded-xl bg-indigo-500 px-3 py-2 text-xs font-bold text-white hover:bg-indigo-400">Copy Meta-Prompt</button>
-        <button type="button" onclick="fillSampleIdea()" class="rounded-xl bg-white/10 px-3 py-2 text-xs font-semibold hover:bg-white/20">Try Example</button>
+        <button type="button" onclick="copyTextById('mp-output')" class="flex-1 rounded-xl bg-indigo-500 px-3 py-2 text-base font-bold text-white hover:bg-indigo-400">Copy Meta-Prompt</button>
+        <button type="button" onclick="fillSampleIdea()" class="rounded-xl bg-white/10 px-3 py-2 text-base font-semibold hover:bg-white/20">Try Example</button>
       </div>
     </div>
   </div>
@@ -549,8 +549,8 @@ main{padding:0!important;margin:0!important}
 <!-- CHEAT SHEET -->
 <section id="cheat-sheet" class="scroll-mt-24 card sm:p-8">
   <div class="flex flex-wrap items-center justify-between gap-3">
-    <div><h2 class="text-2xl font-extrabold text-slate-900">📋 1-Page Cheat Sheet</h2><p class="text-xs text-slate-500">AI Video in Google Vids — print on US Letter</p></div>
-    <button type="button" onclick="window.print()" class="no-print rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700">🖨️ Print / Save PDF</button>
+    <div><h2 class="text-4xl font-extrabold text-slate-900">📋 1-Page Cheat Sheet</h2><p class="text-base text-slate-500">AI Video in Google Vids — print on US Letter</p></div>
+    <button type="button" onclick="window.print()" class="no-print rounded-xl bg-emerald-600 px-4 py-2 text-base font-bold text-white hover:bg-emerald-700">🖨️ Print / Save PDF</button>
   </div>
   <div class="cheat-grid mt-4 grid gap-3 md:grid-cols-2" id="cheat-grid"></div>
 </section>
@@ -558,15 +558,15 @@ main{padding:0!important;margin:0!important}
 <!-- GLOSSARY -->
 <section id="glossary" class="scroll-mt-24 card sm:p-8">
   <span class="pill bg-slate-100 text-slate-700">Reference</span>
-  <h2 class="mt-2 text-2xl font-extrabold text-slate-900">Glossary</h2>
-  <input id="gl-search" oninput="renderGlossary()" placeholder="Search a term…" class="mt-3 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs sm:w-72" />
+  <h2 class="mt-2 text-4xl font-extrabold text-slate-900">Glossary</h2>
+  <input id="gl-search" oninput="renderGlossary()" placeholder="Search a term…" class="mt-3 w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-base sm:w-72" />
   <div class="mt-3 overflow-x-auto"><table class="tbl" id="gl-table"></table></div>
 </section>
 
 </main>
 </div>
 
-<footer class="no-print border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">AI Video Generation Class • Google Vids + Meta-Prompting</footer>
+<footer class="no-print border-t border-slate-200 bg-white py-6 text-center text-base text-slate-500">AI Video Generation Class • Google Vids + Meta-Prompting</footer>
 <script>
 /* ================= DATA ================= */
 var SECTIONS=[
@@ -728,36 +728,36 @@ function nextId(p){_uid++;return p+'-'+_uid;}
 function tokens(parts){
   return parts.map(function(p){return '<span class="p6-token" data-part="'+p[0]+'">['+esc(p[1])+'] '+esc(p[2])+'</span>';}).join(' ');
 }
-var BADGE_VIDS='<span class="mr-2 inline-block rounded-md bg-emerald-600 px-2 py-0.5 text-[10px] font-extrabold tracking-wide text-white">PASTE INTO GOOGLE VIDS</span>';
-var BADGE_AI='<span class="mr-2 inline-block rounded-md bg-indigo-600 px-2 py-0.5 text-[10px] font-extrabold tracking-wide text-white">GIVE TO CLAUDE / GEMINI / CHATGPT</span>';
+var BADGE_VIDS='<span class="mr-2 inline-block rounded-md bg-emerald-600 px-2 py-0.5 text-xs font-extrabold tracking-wide text-white">PASTE INTO GOOGLE VIDS</span>';
+var BADGE_AI='<span class="mr-2 inline-block rounded-md bg-indigo-600 px-2 py-0.5 text-xs font-extrabold tracking-wide text-white">GIVE TO CLAUDE / GEMINI / CHATGPT</span>';
 function askBlock(title,text){
   var id=nextId('ask');
-  return '<div class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/60 p-4"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-bold uppercase tracking-wider text-indigo-800">'+BADGE_AI+esc(title)+'</span>'+
-    '<button type="button" onclick="copyTextById(\''+id+'\')" class="rounded-lg bg-indigo-600 px-3 py-1 text-xs font-semibold text-white hover:bg-indigo-700">Copy request</button></div>'+
+  return '<div class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/60 p-4"><div class="flex flex-wrap items-center justify-between gap-2"><span class="text-base font-bold uppercase tracking-wider text-indigo-800">'+BADGE_AI+esc(title)+'</span>'+
+    '<button type="button" onclick="copyTextById(\''+id+'\')" class="rounded-lg bg-indigo-600 px-3 py-1 text-base font-semibold text-white hover:bg-indigo-700">Copy request</button></div>'+
     '<p id="'+id+'" class="copybox mt-2.5" style="white-space:pre-wrap">'+esc(text)+'</p></div>';
 }
 function promptBlock(title,parts,clean,opts){
   opts=opts||{};var id=nextId('pb');
   return '<div class="rounded-2xl border-2 border-emerald-200 p-4 '+(opts.bg||'bg-white')+'">'+
-    '<div class="flex flex-wrap items-center justify-between gap-2"><span class="text-xs font-bold uppercase tracking-wider text-slate-600">'+BADGE_VIDS+esc(title)+'</span>'+
-    '<button type="button" onclick="copyTextById(\''+id+'\')" class="rounded-lg bg-slate-900 px-3 py-1 text-xs font-semibold text-white hover:bg-indigo-600">Copy Prompt</button></div>'+
-    '<p class="mt-2.5 text-sm leading-loose text-slate-800">'+tokens(parts)+'</p>'+
-    '<span id="'+id+'" class="hidden">'+esc(clean)+'</span>'+(opts.where?'<p class="mt-2 rounded-lg bg-emerald-50 px-2.5 py-1.5 text-[11px] text-emerald-900"><b>Where it goes:</b> '+opts.where+'</p>':'')+'</div>';
+    '<div class="flex flex-wrap items-center justify-between gap-2"><span class="text-base font-bold uppercase tracking-wider text-slate-600">'+BADGE_VIDS+esc(title)+'</span>'+
+    '<button type="button" onclick="copyTextById(\''+id+'\')" class="rounded-lg bg-slate-900 px-3 py-1 text-base font-semibold text-white hover:bg-indigo-600">Copy Prompt</button></div>'+
+    '<p class="mt-2.5 text-lg leading-loose text-slate-800">'+tokens(parts)+'</p>'+
+    '<span id="'+id+'" class="hidden">'+esc(clean)+'</span>'+(opts.where?'<p class="mt-2 rounded-lg bg-emerald-50 px-2.5 py-1.5 text-sm text-emerald-900"><b>Where it goes:</b> '+opts.where+'</p>':'')+'</div>';
 }
 function copyCard(title,text,id,where){
-  return '<div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><div class="flex justify-between gap-2"><span class="text-xs font-bold uppercase tracking-wider text-slate-600">'+esc(title)+'</span>'+
-    '<button type="button" onclick="copyTextById(\''+id+'\')" class="rounded-lg bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 ring-1 ring-slate-200 hover:bg-indigo-50">Copy</button></div>'+
-    '<p id="'+id+'" class="mt-2 text-xs leading-relaxed text-slate-800">'+esc(text)+'</p>'+(where?'<p class="mt-2 rounded-lg bg-emerald-50 px-2 py-1 text-[11px] text-emerald-900"><b>Where it goes:</b> '+where+'</p>':'')+'</div>';
+  return '<div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><div class="flex justify-between gap-2"><span class="text-base font-bold uppercase tracking-wider text-slate-600">'+esc(title)+'</span>'+
+    '<button type="button" onclick="copyTextById(\''+id+'\')" class="rounded-lg bg-white px-2.5 py-1 text-base font-semibold text-slate-700 ring-1 ring-slate-200 hover:bg-indigo-50">Copy</button></div>'+
+    '<p id="'+id+'" class="mt-2 text-base leading-relaxed text-slate-800">'+esc(text)+'</p>'+(where?'<p class="mt-2 rounded-lg bg-emerald-50 px-2 py-1 text-sm text-emerald-900"><b>Where it goes:</b> '+where+'</p>':'')+'</div>';
 }
 function conceptCards(list){
-  return list.map(function(c){return '<div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-xs font-bold '+c[2]+'">'+esc(c[0])+'</div><p class="mt-1.5 text-xs leading-relaxed text-slate-600">'+esc(c[1])+'</p></div>';}).join('');
+  return list.map(function(c){return '<div class="rounded-2xl border border-slate-200 bg-slate-50 p-4"><div class="text-base font-bold '+c[2]+'">'+esc(c[0])+'</div><p class="mt-1.5 text-base leading-relaxed text-slate-600">'+esc(c[1])+'</p></div>';}).join('');
 }
 
 /* ================= STRUCTURE ================= */
 function renderNav(){
   var h='';
   SECTIONS.forEach(function(s){
-    if(s.group)h+='<p class="px-2 '+(h?'pt-3 ':'')+'pb-1 text-[11px] font-bold uppercase tracking-wider text-slate-400">'+esc(s.group)+'</p>';
+    if(s.group)h+='<p class="px-2 '+(h?'pt-3 ':'')+'pb-1 text-sm font-bold uppercase tracking-wider text-slate-400">'+esc(s.group)+'</p>';
     h+='<a href="#'+s.id+'" onclick="closeMobileMenu()" class="nav-link flex items-center rounded-xl px-3 py-2 font-medium text-slate-700 hover:bg-indigo-50 hover:text-indigo-700">'+esc(s.nav)+(document.querySelector('#'+s.id+' .instructor-only')?'<span class="instr-dot ml-auto h-2 w-2 shrink-0 rounded-full bg-amber-500" title="Has instructor notes"></span>':'')+'</a>';
   });
   $('nav-list').innerHTML=h;
@@ -766,69 +766,69 @@ function renderHeads(){
   SECTIONS.forEach(function(s){
     if(!s.h)return;
     $(s.h).innerHTML='<div class="flex flex-wrap items-start justify-between gap-4 border-b border-slate-100 pb-5"><div>'+
-      '<span class="pill '+BADGE_BG[s.color]+'">'+esc(s.badge)+'</span><h2 class="mt-2 text-2xl font-extrabold text-slate-900">'+esc(s.title)+'</h2>'+
-      (s.sub?'<p class="mt-1 text-sm text-slate-600">'+esc(s.sub)+'</p>':'')+'</div>'+
-      '<label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100">'+
+      '<span class="pill '+BADGE_BG[s.color]+'">'+esc(s.badge)+'</span><h2 class="mt-2 text-4xl font-extrabold text-slate-900">'+esc(s.title)+'</h2>'+
+      (s.sub?'<p class="mt-1 text-lg text-slate-600">'+esc(s.sub)+'</p>':'')+'</div>'+
+      '<label class="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-base font-semibold text-slate-700 hover:bg-slate-100">'+
       '<input type="checkbox" class="section-check h-4 w-4 rounded border-slate-300 text-indigo-600" onchange="updateProgress()" /><span>Mark Complete</span></label></div>';
   });
 }
 function renderLegend(){
   var cols={subject:'bg-blue-100 text-blue-800',action:'bg-emerald-100 text-emerald-800',setting:'bg-amber-100 text-amber-800',camera:'bg-purple-100 text-purple-800',style:'bg-rose-100 text-rose-800',mood:'bg-cyan-100 text-cyan-800',sound:'bg-orange-100 text-orange-800'};
-  $('legend').innerHTML=Object.keys(cols).map(function(k){return '<button type="button" onclick="toggleHighlightPart(\''+k+'\')" class="rounded-md px-2 py-0.5 text-[11px] font-semibold '+cols[k]+'">'+k.charAt(0).toUpperCase()+k.slice(1)+'</button>';}).join('');
+  $('legend').innerHTML=Object.keys(cols).map(function(k){return '<button type="button" onclick="toggleHighlightPart(\''+k+'\')" class="rounded-md px-2 py-0.5 text-sm font-semibold '+cols[k]+'">'+k.charAt(0).toUpperCase()+k.slice(1)+'</button>';}).join('');
 }
 
 /* ================= CONTENT RENDER ================= */
 function renderOverview(){
   $('prep-list').innerHTML=PREP.map(function(t){return '<li class="flex items-start gap-2 rounded-xl bg-white p-3 ring-1 ring-amber-200"><input type="checkbox" class="mt-0.5 h-4 w-4" /><span>'+esc(t)+'</span></li>';}).join('');
-  $('starter-grid').innerHTML=STARTERS.map(function(s,i){var id='starter-'+i;return '<div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><div class="flex justify-between"><span class="text-xs font-bold text-'+s[1]+'-800">'+esc(s[0])+'</span><button type="button" onclick="copyTextById(\''+id+'\')" class="rounded-lg bg-white px-2.5 py-1 text-[11px] font-semibold ring-1 ring-slate-200 hover:bg-indigo-50">Copy</button></div><p id="'+id+'" class="mt-2 text-xs leading-relaxed text-slate-600">'+esc(s[2])+'</p></div>';}).join('');
+  $('starter-grid').innerHTML=STARTERS.map(function(s,i){var id='starter-'+i;return '<div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><div class="flex justify-between"><span class="text-base font-bold text-'+s[1]+'-800">'+esc(s[0])+'</span><button type="button" onclick="copyTextById(\''+id+'\')" class="rounded-lg bg-white px-2.5 py-1 text-sm font-semibold ring-1 ring-slate-200 hover:bg-indigo-50">Copy</button></div><p id="'+id+'" class="mt-2 text-base leading-relaxed text-slate-600">'+esc(s[2])+'</p></div>';}).join('');
   buildImagePrompt();
 }
 var curBeat=0;
 function renderBeats(){
   $('beat-tabs').innerHTML=BEATS.map(function(b,i){return '<button type="button" class="tab-btn'+(i===curBeat?' on':'')+'" onclick="curBeat='+i+';renderBeats()">'+esc(b.t)+' • '+b.s+'</button>';}).join('');
   var b=BEATS[curBeat];
-  $('beat-panel').innerHTML='<div class="grid gap-3 md:grid-cols-3 text-xs text-slate-700"><div><div class="font-bold text-slate-900">Its job</div><p class="mt-1">'+esc(b.job)+'</p></div><div><div class="font-bold text-slate-900">What it looks like</div><p class="mt-1">'+esc(b.look)+'</p></div><div><div class="font-bold text-slate-900">Example: iced matcha ad</div><p class="mt-1">'+esc(b.ex)+'</p></div></div>';
+  $('beat-panel').innerHTML='<div class="grid gap-3 md:grid-cols-3 text-base text-slate-700"><div><div class="font-bold text-slate-900">Its job</div><p class="mt-1">'+esc(b.job)+'</p></div><div><div class="font-bold text-slate-900">What it looks like</div><p class="mt-1">'+esc(b.look)+'</p></div><div><div class="font-bold text-slate-900">Example: iced matcha ad</div><p class="mt-1">'+esc(b.ex)+'</p></div></div>';
 }
 function renderFormula(){
   $('six-cards').innerHTML=PART_INFO.map(function(p){
-    return '<button type="button" onclick="toggleHighlightPart(\''+p[0]+'\')" class="rounded-2xl border p-3.5 text-left transition hover:shadow-sm '+PART_BG[p[5]]+'"><div class="text-xs font-extrabold uppercase tracking-wide">'+p[1]+'</div><div class="mt-0.5 text-xs font-semibold text-slate-800">'+esc(p[2])+'</div><div class="mt-1.5 text-[11px] text-slate-700"><b>Write:</b> '+esc(p[3])+'</div><div class="mt-1 text-[11px] text-slate-500"><b>Avoid:</b> '+esc(p[4])+'</div></button>';}).join('');
+    return '<button type="button" onclick="toggleHighlightPart(\''+p[0]+'\')" class="rounded-2xl border p-3.5 text-left transition hover:shadow-sm '+PART_BG[p[5]]+'"><div class="text-base font-extrabold uppercase tracking-wide">'+p[1]+'</div><div class="mt-0.5 text-base font-semibold text-slate-800">'+esc(p[2])+'</div><div class="mt-1.5 text-sm text-slate-700"><b>Write:</b> '+esc(p[3])+'</div><div class="mt-1 text-sm text-slate-500"><b>Avoid:</b> '+esc(p[4])+'</div></button>';}).join('');
   var cid=nextId('pb');
-  $('ex-candle').innerHTML='<p class="text-sm leading-loose">'+tokens(CANDLE)+'</p><div class="mt-2"><button type="button" onclick="copyTextById(\''+cid+'\')" class="rounded-lg bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700 hover:bg-indigo-100">Copy clean prompt</button></div><span id="'+cid+'" class="hidden">'+esc(CANDLE_CLEAN)+'</span>';
-  $('ex1').innerHTML='<div class="text-xs font-bold uppercase text-slate-500">Example 1 • Product hero (16:9, no sound line)</div><p class="mt-2 text-sm leading-loose">'+tokens(CANDLE)+'</p><button type="button" onclick="copyTextById(\'ex1-clean\')" class="mt-2 rounded-lg bg-slate-900 px-3 py-1 text-xs font-semibold text-white hover:bg-indigo-600">Copy Prompt</button><span id="ex1-clean" class="hidden">'+esc(CANDLE_CLEAN)+'</span>';
-  $('ex2').innerHTML='<div class="text-xs font-bold uppercase text-slate-500">Example 2 • Story moment with sound (9:16)</div><p class="mt-2 text-sm leading-loose">'+tokens(EX2)+'</p><button type="button" onclick="copyTextById(\'ex2-clean\')" class="mt-2 rounded-lg bg-slate-900 px-3 py-1 text-xs font-semibold text-white hover:bg-indigo-600">Copy Prompt</button><span id="ex2-clean" class="hidden">'+esc(EX2_CLEAN)+'</span><p class="mt-2 text-[11px] text-slate-500">The sound effect is tied to an action viewers can see, so it lands on the motion instead of floating over it.</p>';
+  $('ex-candle').innerHTML='<p class="text-lg leading-loose">'+tokens(CANDLE)+'</p><div class="mt-2"><button type="button" onclick="copyTextById(\''+cid+'\')" class="rounded-lg bg-indigo-50 px-2.5 py-1 text-base font-semibold text-indigo-700 hover:bg-indigo-100">Copy clean prompt</button></div><span id="'+cid+'" class="hidden">'+esc(CANDLE_CLEAN)+'</span>';
+  $('ex1').innerHTML='<div class="text-base font-bold uppercase text-slate-500">Example 1 • Product hero (16:9, no sound line)</div><p class="mt-2 text-lg leading-loose">'+tokens(CANDLE)+'</p><button type="button" onclick="copyTextById(\'ex1-clean\')" class="mt-2 rounded-lg bg-slate-900 px-3 py-1 text-base font-semibold text-white hover:bg-indigo-600">Copy Prompt</button><span id="ex1-clean" class="hidden">'+esc(CANDLE_CLEAN)+'</span>';
+  $('ex2').innerHTML='<div class="text-base font-bold uppercase text-slate-500">Example 2 • Story moment with sound (9:16)</div><p class="mt-2 text-lg leading-loose">'+tokens(EX2)+'</p><button type="button" onclick="copyTextById(\'ex2-clean\')" class="mt-2 rounded-lg bg-slate-900 px-3 py-1 text-base font-semibold text-white hover:bg-indigo-600">Copy Prompt</button><span id="ex2-clean" class="hidden">'+esc(EX2_CLEAN)+'</span><p class="mt-2 text-sm text-slate-500">The sound effect is tied to an action viewers can see, so it lands on the motion instead of floating over it.</p>';
 }
 function renderMeta(){
   $('universal-meta-prompt').textContent=META_TEMPLATE;
   $('kulfi-meta').textContent=META_TEMPLATE.replace('[TOPIC / PRODUCT]','mango kulfi sold from a weekend market stall').replace('[PLATFORM]','Instagram Reels').replace('[9:16 vertical / 16:9 widescreen]','9:16 vertical').replace('[AUDIENCE]','families looking for a weekend treat').replace('[CALL TO ACTION]','visit the stall this Saturday').replace('[STYLE AND MOOD]','bright, colorful and festive').replace('[voiceover and music / sound generated with the video / an AI avatar]','voiceover and music');
-  $('wf-steps').innerHTML=WORKFLOW.map(function(w){return '<li class="rounded-2xl border border-indigo-100 bg-indigo-50/60 p-3.5"><div class="text-xs font-extrabold text-indigo-700">'+esc(w[0])+'</div><p class="mt-1 text-xs text-slate-700">'+esc(w[1])+'</p></li>';}).join('');
+  $('wf-steps').innerHTML=WORKFLOW.map(function(w){return '<li class="rounded-2xl border border-indigo-100 bg-indigo-50/60 p-3.5"><div class="text-base font-extrabold text-indigo-700">'+esc(w[0])+'</div><p class="mt-1 text-base text-slate-700">'+esc(w[1])+'</p></li>';}).join('');
   $('brief-table').innerHTML='<tr><th>Brief item</th><th>Why it matters</th><th>Example</th></tr>'+BRIEF.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td><td>'+esc(r[2])+'</td></tr>';}).join('');
-  $('ex-kulfi').innerHTML='<div class="text-xs font-bold uppercase text-slate-500">Shot 1 (Hook), labeled</div><p class="mt-2 text-sm leading-loose">'+tokens(KULFI)+'</p><button type="button" onclick="copyTextById(\'kulfi-clean\')" class="mt-2 rounded-lg bg-slate-900 px-3 py-1 text-xs font-semibold text-white hover:bg-indigo-600">Copy paste-ready version</button><span id="kulfi-clean" class="hidden">'+esc(KULFI_CLEAN)+'</span>';
+  $('ex-kulfi').innerHTML='<div class="text-base font-bold uppercase text-slate-500">Shot 1 (Hook), labeled</div><p class="mt-2 text-lg leading-loose">'+tokens(KULFI)+'</p><button type="button" onclick="copyTextById(\'kulfi-clean\')" class="mt-2 rounded-lg bg-slate-900 px-3 py-1 text-base font-semibold text-white hover:bg-indigo-600">Copy paste-ready version</button><span id="kulfi-clean" class="hidden">'+esc(KULFI_CLEAN)+'</span>';
   $('review-list').innerHTML=REVIEW.map(function(t){return '<li class="flex items-start gap-2"><input type="checkbox" class="mt-0.5 h-4 w-4" /><span>'+esc(t)+'</span></li>';}).join('');
-  $('fix-list').innerHTML=FIXES.map(function(f,i){var id='fix-'+i;return '<div class="rounded-xl bg-slate-50 p-2.5 text-xs"><div class="flex items-start justify-between gap-2"><b class="text-slate-900">'+esc(f[0])+'</b><button type="button" onclick="copyTextById(\''+id+'\')" class="shrink-0 rounded-md bg-white px-2 py-0.5 text-[11px] font-semibold ring-1 ring-slate-200 hover:bg-indigo-50">Copy</button></div><p id="'+id+'" class="mt-1 text-slate-600">'+esc(f[1])+'</p></div>';}).join('');
+  $('fix-list').innerHTML=FIXES.map(function(f,i){var id='fix-'+i;return '<div class="rounded-xl bg-slate-50 p-2.5 text-base"><div class="flex items-start justify-between gap-2"><b class="text-slate-900">'+esc(f[0])+'</b><button type="button" onclick="copyTextById(\''+id+'\')" class="shrink-0 rounded-md bg-white px-2 py-0.5 text-sm font-semibold ring-1 ring-slate-200 hover:bg-indigo-50">Copy</button></div><p id="'+id+'" class="mt-1 text-slate-600">'+esc(f[1])+'</p></div>';}).join('');
 }
 var curA=0,curB=0;
 function renderDemo1(){
   $('d1-concepts').innerHTML=conceptCards(D1_CONCEPTS);
   $('a-tabs').innerHTML=A_OPTS.map(function(o,i){return '<button type="button" class="tab-btn'+(i===curA?' on':'')+'" onclick="curA='+i+';renderDemo1()">'+o.k+': '+esc(o.name)+'</button>';}).join('');
   var o=A_OPTS[curA];
-  $('a-panel').innerHTML='<div class="rounded-2xl border border-slate-200 bg-slate-50/50 p-4"><p class="text-xs text-slate-700"><b>The 3 beats:</b> '+esc(o.beats)+'</p><div class="mt-3 space-y-3">'+
-    '<div class="text-xs font-extrabold uppercase text-indigo-700">Step 1 • Ask the AI to write your prompts</div>'+
+  $('a-panel').innerHTML='<div class="rounded-2xl border border-slate-200 bg-slate-50/50 p-4"><p class="text-base text-slate-700"><b>The 3 beats:</b> '+esc(o.beats)+'</p><div class="mt-3 space-y-3">'+
+    '<div class="text-base font-extrabold uppercase text-indigo-700">Step 1 • Ask the AI to write your prompts</div>'+
     askBlock('Short request, ready to paste',briefA(o.k))+
-    '<p class="text-xs text-slate-600">The AI answers with a 3-beat plan, two clip prompts, a voiceover script, a music prompt and an end card. Those answers should look like Step 2 below. Short on time? Skip Step 1 and use Step 2 directly.</p>'+
-    '<div class="pt-2 text-xs font-extrabold uppercase text-emerald-700">Step 2 • Paste these into Google Vids (ready to use, nothing to edit)</div>'+
+    '<p class="text-base text-slate-600">The AI answers with a 3-beat plan, two clip prompts, a voiceover script, a music prompt and an end card. Those answers should look like Step 2 below. Short on time? Skip Step 1 and use Step 2 directly.</p>'+
+    '<div class="pt-2 text-base font-extrabold uppercase text-emerald-700">Step 2 • Paste these into Google Vids (ready to use, nothing to edit)</div>'+
     promptBlock('Shot 1 (7 s) • Text-to-Video',o.s1,o.s1c,{where:'AI video panel → <b>Create</b> → paste → set 16:9 and 7 seconds → <b>Generate</b> → <b>Insert</b>.'})+
     promptBlock('Shot 2 (7–15 s) • Extend',o.s2,o.s2c,{where:'Select the Shot 1 clip → <b>Extend</b> → paste → <b>Generate</b> → <b>Insert</b>. Same Vids tab as Shot 1.'})+
-    '<div class="grid gap-3 md:grid-cols-2">'+'<details class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><summary class="cursor-pointer text-xs font-bold uppercase tracking-wider text-slate-600">Show voiceover script ('+o.words+' words)</summary><div class="mt-2">'+copyCard('Voiceover script • the AI writes this in Step 1',o.vo,'a-vo','Voiceover → All scenes → paste → Generate')+'</div></details>'+copyCard('Music prompt • 30 seconds',o.music,'a-music','Music → 30s → paste → Generate → Insert')+'</div>'+
-    '<p class="text-xs text-slate-600"><b>End card (type it with the Vids text tool):</b> '+esc(o.end)+'</p></div></div>';
+    '<div class="grid gap-3 md:grid-cols-2">'+'<details class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><summary class="cursor-pointer text-base font-bold uppercase tracking-wider text-slate-600">Show voiceover script ('+o.words+' words)</summary><div class="mt-2">'+copyCard('Voiceover script • the AI writes this in Step 1',o.vo,'a-vo','Voiceover → All scenes → paste → Generate')+'</div></details>'+copyCard('Music prompt • 30 seconds',o.music,'a-music','Music → 30s → paste → Generate → Insert')+'</div>'+
+    '<p class="text-base text-slate-600"><b>End card (type it with the Vids text tool):</b> '+esc(o.end)+'</p></div></div>';
   $('b-tabs').innerHTML=B_OPTS.map(function(o,i){return '<button type="button" class="tab-btn'+(i===curB?' on':'')+'" onclick="curB='+i+';renderDemo1()">'+o.k+': '+esc(o.name.split(' — ')[0])+'</button>';}).join('');
   var b=B_OPTS[curB];
-  $('b-panel').innerHTML='<div class="rounded-2xl border border-slate-200 bg-slate-50/50 p-4"><p class="text-sm font-bold text-slate-900">'+esc(b.name)+'</p><p class="mt-1 text-xs text-slate-700"><b>Teaches:</b> '+esc(b.teaches)+'</p><p class="mt-1 text-xs text-slate-700"><b>The 3 beats:</b> '+esc(b.beats)+'</p><div class="mt-3 space-y-3">'+
-    '<div class="text-xs font-extrabold uppercase text-indigo-700">Step 1 • Ask the AI to write your prompt</div>'+
+  $('b-panel').innerHTML='<div class="rounded-2xl border border-slate-200 bg-slate-50/50 p-4"><p class="text-lg font-bold text-slate-900">'+esc(b.name)+'</p><p class="mt-1 text-base text-slate-700"><b>Teaches:</b> '+esc(b.teaches)+'</p><p class="mt-1 text-base text-slate-700"><b>The 3 beats:</b> '+esc(b.beats)+'</p><div class="mt-3 space-y-3">'+
+    '<div class="text-base font-extrabold uppercase text-indigo-700">Step 1 • Ask the AI to write your prompt</div>'+
     askBlock('Short request, ready to paste',briefB(b.k))+
-    '<p class="text-xs text-slate-600">The AI answers with a 3-beat plan and one full prompt that ends in a Sound line. It should look like Step 2 below. Short on time? Skip Step 1 and use Step 2 directly.</p>'+
-    '<div class="pt-2 text-xs font-extrabold uppercase text-emerald-700">Step 2 • Paste this into Google Vids (ready to use, nothing to edit)</div>'+
+    '<p class="text-base text-slate-600">The AI answers with a 3-beat plan and one full prompt that ends in a Sound line. It should look like Step 2 below. Short on time? Skip Step 1 and use Step 2 directly.</p>'+
+    '<div class="pt-2 text-base font-extrabold uppercase text-emerald-700">Step 2 • Paste this into Google Vids (ready to use, nothing to edit)</div>'+
     promptBlock('One 15-second clip • Video and sound together',b.p,b.c,{where:'AI video panel → <b>Create</b> → paste the whole prompt, Sound line included → Omni settings: <b>Portrait</b>, 15 seconds → <b>Generate</b> → play with sound on → <b>Insert</b>.'})+
-    (b.fix?'<p class="rounded-lg bg-amber-50 p-2 text-xs text-amber-950 ring-1 ring-amber-200">'+esc(b.fix)+'</p>':'')+'</div></div>';
+    (b.fix?'<p class="rounded-lg bg-amber-50 p-2 text-base text-amber-950 ring-1 ring-amber-200">'+esc(b.fix)+'</p>':'')+'</div></div>';
   applyHighlight();
 }
 function renderDemos(){
@@ -839,32 +839,32 @@ function renderDemos(){
 }
 function renderEthics(){
   var col={green:['emerald','bg-emerald-600'],yellow:['amber','bg-amber-500'],red:['rose','bg-rose-600']};
-  $('scenarios').innerHTML=SCEN.map(function(s,i){var c=col[s[1]][0];return '<button type="button" onclick="toggleScenarioCard(\'verdict-'+i+'\')" class="w-full rounded-2xl border border-slate-200 bg-slate-50/70 p-4 text-left transition hover:border-indigo-300 hover:bg-white"><div class="flex justify-between"><span class="text-[11px] font-bold uppercase text-slate-400">Scenario '+(i+1)+'</span><span class="text-[11px] font-semibold text-indigo-600">Click for verdict</span></div><p class="mt-1.5 text-xs font-medium text-slate-800">'+esc(s[0])+'</p><div id="verdict-'+i+'" class="mt-3 hidden rounded-xl border border-'+c+'-200 bg-'+c+'-50 p-3 text-xs text-'+c+'-950"><span class="inline-block rounded-md '+col[s[1]][1]+' px-2 py-0.5 text-[10px] font-bold text-white">'+s[2]+'</span><p class="mt-1.5">'+esc(s[3])+'</p></div></button>';}).join('');
+  $('scenarios').innerHTML=SCEN.map(function(s,i){var c=col[s[1]][0];return '<button type="button" onclick="toggleScenarioCard(\'verdict-'+i+'\')" class="w-full rounded-2xl border border-slate-200 bg-slate-50/70 p-4 text-left transition hover:border-indigo-300 hover:bg-white"><div class="flex justify-between"><span class="text-sm font-bold uppercase text-slate-400">Scenario '+(i+1)+'</span><span class="text-sm font-semibold text-indigo-600">Click for verdict</span></div><p class="mt-1.5 text-base font-medium text-slate-800">'+esc(s[0])+'</p><div id="verdict-'+i+'" class="mt-3 hidden rounded-xl border border-'+c+'-200 bg-'+c+'-50 p-3 text-base text-'+c+'-950"><span class="inline-block rounded-md '+col[s[1]][1]+' px-2 py-0.5 text-xs font-bold text-white">'+s[2]+'</span><p class="mt-1.5">'+esc(s[3])+'</p></div></button>';}).join('');
 }
 function renderRecap(){
-  $('golden').innerHTML=GOLDEN.map(function(g,i){var parts=g[2].split(' ');return '<div class="rounded-2xl p-4 '+g[2].split(' ')[0]+' text-white"><div class="text-xl font-extrabold opacity-50">0'+(i+1)+'</div><div class="mt-1 font-bold">'+esc(g[0])+'</div><p class="mt-1 text-xs opacity-90">'+esc(g[1])+'</p></div>';}).join('');
-  $('faq').innerHTML=FAQ.map(function(f){return '<details class="group rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><summary class="flex cursor-pointer list-none items-center justify-between text-sm font-bold text-slate-900"><span>'+esc(f[0])+'</span><span class="text-slate-400 transition group-open:rotate-180">▼</span></summary><p class="mt-2 text-xs leading-relaxed text-slate-600">'+esc(f[1])+'</p></details>';}).join('');
+  $('golden').innerHTML=GOLDEN.map(function(g,i){var parts=g[2].split(' ');return '<div class="rounded-2xl p-4 '+g[2].split(' ')[0]+' text-white"><div class="text-3xl font-extrabold opacity-50">0'+(i+1)+'</div><div class="mt-1 font-bold">'+esc(g[0])+'</div><p class="mt-1 text-base opacity-90">'+esc(g[1])+'</p></div>';}).join('');
+  $('faq').innerHTML=FAQ.map(function(f){return '<details class="group rounded-2xl border border-slate-200 bg-slate-50/70 p-4"><summary class="flex cursor-pointer list-none items-center justify-between text-lg font-bold text-slate-900"><span>'+esc(f[0])+'</span><span class="text-slate-400 transition group-open:rotate-180">▼</span></summary><p class="mt-2 text-base leading-relaxed text-slate-600">'+esc(f[1])+'</p></details>';}).join('');
 }
 function renderLab(){
-  $('setup-list').innerHTML=SETUP.map(function(t,i){return '<li class="flex gap-3 rounded-xl bg-slate-50 p-3 text-xs text-slate-700 ring-1 ring-slate-200/70"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-[11px] font-bold text-white">'+(i+1)+'</span><span>'+t+'</span></li>';}).join('');
+  $('setup-list').innerHTML=SETUP.map(function(t,i){return '<li class="flex gap-3 rounded-xl bg-slate-50 p-3 text-base text-slate-700 ring-1 ring-slate-200/70"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-indigo-600 text-sm font-bold text-white">'+(i+1)+'</span><span>'+t+'</span></li>';}).join('');
   $('ref-table').innerHTML='<tr><th>Task</th><th>Clicks</th></tr>'+REF.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>';}).join('');
-  $('stage-list').innerHTML=STAGES.map(function(s,i){return '<li class="rounded-2xl border border-slate-200 bg-slate-50 p-3.5"><div class="text-xs font-extrabold text-indigo-700">Stage '+(i+1)+' — '+esc(s[0])+'</div><p class="mt-1 text-xs text-slate-600">'+esc(s[1])+'</p></li>';}).join('');
+  $('stage-list').innerHTML=STAGES.map(function(s,i){return '<li class="rounded-2xl border border-slate-200 bg-slate-50 p-3.5"><div class="text-base font-extrabold text-indigo-700">Stage '+(i+1)+' — '+esc(s[0])+'</div><p class="mt-1 text-base text-slate-600">'+esc(s[1])+'</p></li>';}).join('');
   $('final-list').innerHTML=FINAL.map(function(t){return '<li class="flex items-start gap-2"><input type="checkbox" class="mt-0.5 h-4 w-4" /><span>'+esc(t)+'</span></li>';}).join('');
   $('tracks').innerHTML=TRACKS.map(function(t,idx){
     var c=t.color;
     return '<details'+(idx===0?' open':'')+' class="track-card group rounded-2xl border border-slate-200 bg-white shadow-sm transition open:border-'+c+'-300 open:ring-1 open:ring-'+c+'-100">'+
-    '<summary class="flex cursor-pointer list-none flex-wrap items-center justify-between gap-3 p-4 sm:p-5"><div class="space-y-1.5"><div class="flex flex-wrap items-center gap-2"><span class="rounded-md bg-'+c+'-100 px-2.5 py-0.5 text-xs font-bold text-'+c+'-800">Track '+t.n+'</span><span class="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">'+esc(t.tag)+'</span></div><h3 class="text-base font-extrabold text-slate-900">'+esc(t.title)+'</h3><p class="text-xs text-slate-600">'+esc(t.goal)+'</p></div><div class="rounded-xl bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-700 ring-1 ring-slate-200">Step-by-step guide ▼</div></summary>'+
+    '<summary class="flex cursor-pointer list-none flex-wrap items-center justify-between gap-3 p-4 sm:p-5"><div class="space-y-1.5"><div class="flex flex-wrap items-center gap-2"><span class="rounded-md bg-'+c+'-100 px-2.5 py-0.5 text-base font-bold text-'+c+'-800">Track '+t.n+'</span><span class="rounded-md bg-slate-100 px-2 py-0.5 text-sm font-semibold text-slate-600">'+esc(t.tag)+'</span></div><h3 class="text-xl font-extrabold text-slate-900">'+esc(t.title)+'</h3><p class="text-base text-slate-600">'+esc(t.goal)+'</p></div><div class="rounded-xl bg-slate-50 px-3 py-1.5 text-base font-semibold text-slate-700 ring-1 ring-slate-200">Step-by-step guide ▼</div></summary>'+
     '<div class="space-y-4 border-t border-slate-100 px-4 pt-4 pb-5 sm:px-5">'+
-    '<div class="flex flex-wrap gap-2">'+t.links.map(function(l){return '<a href="'+l[0]+'" class="rounded-lg bg-slate-50 px-2.5 py-1 text-xs font-semibold text-indigo-700 ring-1 ring-slate-200 hover:bg-indigo-600 hover:text-white">'+esc(l[1])+' →</a>';}).join('')+'</div>'+
-    '<div class="flex flex-wrap gap-2">'+t.ideas.map(function(i){return '<span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-700">'+esc(i)+'</span>';}).join('')+'</div>'+
-    (t.note?'<div class="rounded-xl border border-rose-200 bg-rose-50 p-3 text-xs text-rose-950">'+esc(t.note)+'</div>':'')+
-    '<ol class="space-y-2 text-xs leading-relaxed text-slate-700">'+t.steps.map(function(s,i){return '<li class="flex gap-3 rounded-xl bg-slate-50 p-3 ring-1 ring-slate-200/70"><input type="checkbox" class="mt-0.5 h-4 w-4 shrink-0" /><span><b class="text-slate-900">'+(i+1)+'.</b> '+s+'</span></li>';}).join('')+'</ol>'+
-    '<div class="rounded-xl border border-amber-200 bg-amber-50/80 p-3 text-xs text-amber-950"><b>Stuck? Quick fixes</b><ul class="mt-1 list-disc space-y-1 pl-4">'+t.fixes.map(function(f){return '<li>'+f+'</li>';}).join('')+'</ul></div>'+
-    '<div class="flex justify-end"><button type="button" onclick="selectTrackInBuilder(\''+t.mode+'\')" class="rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-bold text-white hover:bg-indigo-700">✨ Load Track '+t.n+' in Meta-Prompt Builder →</button></div></div></details>';
+    '<div class="flex flex-wrap gap-2">'+t.links.map(function(l){return '<a href="'+l[0]+'" class="rounded-lg bg-slate-50 px-2.5 py-1 text-base font-semibold text-indigo-700 ring-1 ring-slate-200 hover:bg-indigo-600 hover:text-white">'+esc(l[1])+' →</a>';}).join('')+'</div>'+
+    '<div class="flex flex-wrap gap-2">'+t.ideas.map(function(i){return '<span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-base font-medium text-slate-700">'+esc(i)+'</span>';}).join('')+'</div>'+
+    (t.note?'<div class="rounded-xl border border-rose-200 bg-rose-50 p-3 text-base text-rose-950">'+esc(t.note)+'</div>':'')+
+    '<ol class="space-y-2 text-base leading-relaxed text-slate-700">'+t.steps.map(function(s,i){return '<li class="flex gap-3 rounded-xl bg-slate-50 p-3 ring-1 ring-slate-200/70"><input type="checkbox" class="mt-0.5 h-4 w-4 shrink-0" /><span><b class="text-slate-900">'+(i+1)+'.</b> '+s+'</span></li>';}).join('')+'</ol>'+
+    '<div class="rounded-xl border border-amber-200 bg-amber-50/80 p-3 text-base text-amber-950"><b>Stuck? Quick fixes</b><ul class="mt-1 list-disc space-y-1 pl-4">'+t.fixes.map(function(f){return '<li>'+f+'</li>';}).join('')+'</ul></div>'+
+    '<div class="flex justify-end"><button type="button" onclick="selectTrackInBuilder(\''+t.mode+'\')" class="rounded-xl bg-indigo-600 px-4 py-2.5 text-base font-bold text-white hover:bg-indigo-700">✨ Load Track '+t.n+' in Meta-Prompt Builder →</button></div></div></details>';
   }).join('');
 }
 function renderCheat(){
-  $('cheat-grid').innerHTML=CHEAT.map(function(c){return '<div class="cheat-card rounded-2xl border border-slate-200 bg-slate-50 p-3.5"><div class="text-xs font-extrabold uppercase tracking-wide text-indigo-700">'+esc(c[0])+'</div><div class="mt-1.5 text-xs leading-relaxed text-slate-700">'+c[1]+'</div></div>';}).join('');
+  $('cheat-grid').innerHTML=CHEAT.map(function(c){return '<div class="cheat-card rounded-2xl border border-slate-200 bg-slate-50 p-3.5"><div class="text-base font-extrabold uppercase tracking-wide text-indigo-700">'+esc(c[0])+'</div><div class="mt-1.5 text-base leading-relaxed text-slate-700">'+c[1]+'</div></div>';}).join('');
 }
 function renderGlossary(){
   var q=($('gl-search').value||'').toLowerCase();
@@ -883,8 +883,8 @@ function setMode(mode,silent){
     var n=document.querySelectorAll('.instructor-only').length;
     showToast(inst?'Instructor mode on: '+n+' notes shown (amber dots in the sidebar)':'Audience mode on: instructor notes hidden');
   }
-  $('btn-instructor-mode').className='rounded-lg px-3 py-1.5 text-xs font-semibold '+(inst?'bg-white text-slate-900 shadow-sm':'text-slate-600 hover:text-slate-900');
-  $('btn-audience-mode').className='rounded-lg px-3 py-1.5 text-xs font-semibold '+(inst?'text-slate-600 hover:text-slate-900':'bg-white text-slate-900 shadow-sm');
+  $('btn-instructor-mode').className='rounded-lg px-2.5 py-1.5 text-sm font-semibold sm:px-3 sm:text-base '+(inst?'bg-white text-slate-900 shadow-sm':'text-slate-600 hover:text-slate-900');
+  $('btn-audience-mode').className='rounded-lg px-2.5 py-1.5 text-sm font-semibold sm:px-3 sm:text-base '+(inst?'text-slate-600 hover:text-slate-900':'bg-white text-slate-900 shadow-sm');
 }
 function applyHighlight(){}
 function setHighlightPart(p){if(p)document.body.setAttribute('data-highlight-part',p);else document.body.removeAttribute('data-highlight-part');}
@@ -893,8 +893,8 @@ function switchComparison(t){
   var weak=t==='weak';
   $('cmp-weak-panel').classList.toggle('hidden',!weak);
   $('cmp-strong-panel').classList.toggle('hidden',weak);
-  $('cmp-weak-btn').className='rounded-lg px-3 py-1 text-xs font-semibold '+(weak?'bg-white text-rose-700 shadow-sm':'text-slate-700');
-  $('cmp-strong-btn').className='rounded-lg px-3 py-1 text-xs font-semibold '+(weak?'text-slate-700':'bg-white text-indigo-700 shadow-sm');
+  $('cmp-weak-btn').className='rounded-lg px-3 py-1 text-base font-semibold '+(weak?'bg-white text-rose-700 shadow-sm':'text-slate-700');
+  $('cmp-strong-btn').className='rounded-lg px-3 py-1 text-base font-semibold '+(weak?'text-slate-700':'bg-white text-indigo-700 shadow-sm');
 }
 function buildImagePrompt(){
   var cat=$('img-cat').value,ratio=$('img-ratio').value,subj=$('img-subject').value.trim()||'[YOUR SUBJECT]',light=$('img-lighting').value;
